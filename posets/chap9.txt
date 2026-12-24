@@ -1,0 +1,201 @@
+  
+  [1X9 [33X[0;0YPosets of subgroups of a finite group[133X[101X
+  
+  
+  [1X9.1 [33X[0;0YPosets of subgroups[133X[101X
+  
+  [1X9.1-1 PosetOfSubgroups[101X
+  
+  [33X[1;0Y[29X[2XPosetOfSubgroups[102X( [3XG[103X ) [32X operation[133X
+  
+  [33X[0;0YThe poset of subgroups of [23XG[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XPosetOfSubgroups(AlternatingGroup(5));[127X[104X
+    [4X[28X<finite poset of size 59>[128X[104X
+    [4X[25Xgap>[125X [27XPosetOfSubgroups(CyclicGroup(16));[127X[104X
+    [4X[28X<finite poset of size 5>[128X[104X
+  [4X[32X[104X
+  
+  [1X9.1-2 PosetOfpSubgroups[101X
+  
+  [33X[1;0Y[29X[2XPosetOfpSubgroups[102X( [3XG[103X, [3Xp[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XBrownPoset[102X( [3XG[103X, [3Xp[103X ) [32X operation[133X
+  
+  [33X[0;0YThe poset [23X\mathcal{S}_p(G)[123X of nontrivial [23Xp[123X-subgroups of [23XG[123X, also known as the
+  Brown poset of [23XG[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XSpG:=BrownPoset(AlternatingGroup(5),2);[127X[104X
+    [4X[28X<finite poset of size 20>[128X[104X
+    [4X[25Xgap>[125X [27XCore(SpG);[127X[104X
+    [4X[28X<finite poset of size 5>[128X[104X
+  [4X[32X[104X
+  
+  [1X9.1-3 ElementaryAbelianpSubgroups[101X
+  
+  [33X[1;0Y[29X[2XElementaryAbelianpSubgroups[102X( [3XG[103X, [3Xp[103X[, [3Xr[103X] ) [32X function[133X
+  
+  [33X[0;0YThe  list of nontrivial elementary abelian [23Xp[123X-subgroups of [23XG[123X. If the optional
+  parameter  [3Xr[103X  is  given,  then  it returns the nontrivial elementary abelian
+  [23Xp[123X-subgroups of rank at most [23Xr[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XElementaryAbelianpSubgroups(AlternatingGroup(5),2);[127X[104X
+    [4X[28X[ Group([ (1,3)(2,4) ]), Group([ (1,4)(2,3) ]), Group([ (1,2)(3,4) ]), Group([ (1,2)(3,5) ]), Group([ (1,5)(2,3) ]),[128X[104X
+    [4X[28X  Group([ (1,3)(2,5) ]), Group([ (2,5)(3,4) ]), Group([ (2,3)(4,5) ]), Group([ (2,4)(3,5) ]), Group([ (1,3)(4,5) ]),[128X[104X
+    [4X[28X  Group([ (1,5)(3,4) ]), Group([ (1,4)(3,5) ]), Group([ (1,4)(2,5) ]), Group([ (1,5)(2,4) ]), Group([ (1,2)(4,5) ]),[128X[104X
+    [4X[28X  Group([ (1,3)(2,4), (1,2)(3,4) ]), Group([ (1,5)(2,3), (1,2)(3,5) ]), Group([ (2,4)(3,5), (2,3)(4,5) ]),[128X[104X
+    [4X[28X  Group([ (1,5)(3,4), (1,3)(4,5) ]), Group([ (1,4)(2,5), (1,2)(4,5) ]) ][128X[104X
+    [4X[25Xgap>[125X [27XElementaryAbelianpSubgroups(AlternatingGroup(5),2,1);[127X[104X
+    [4X[28X[ Group([ (1,3)(2,4) ]), Group([ (1,4)(2,3) ]), Group([ (1,2)(3,4) ]), Group([ (1,2)(3,5) ]), Group([ (1,5)(2,3) ]),[128X[104X
+    [4X[28X  Group([ (1,3)(2,5) ]), Group([ (2,5)(3,4) ]), Group([ (2,3)(4,5) ]), Group([ (2,4)(3,5) ]), Group([ (1,3)(4,5) ]),[128X[104X
+    [4X[28X  Group([ (1,5)(3,4) ]), Group([ (1,4)(3,5) ]), Group([ (1,4)(2,5) ]), Group([ (1,5)(2,4) ]), Group([ (1,2)(4,5) ]) ][128X[104X
+  [4X[32X[104X
+  
+  [1X9.1-4 PosetOfElementaryAbelianpSubgroups[101X
+  
+  [33X[1;0Y[29X[2XPosetOfElementaryAbelianpSubgroups[102X( [3XG[103X, [3Xp[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XQuillenPoset[102X( [3XG[103X, [3Xp[103X ) [32X operation[133X
+  
+  [33X[0;0YThe  poset  [23X\mathcal{A}_p(G)[123X of nontrivial elementary abelian [23Xp[123X-subgroups of
+  [23XG[123X, also known as the Quillen poset of [23XG[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XApG:=QuillenPoset(AlternatingGroup(6),2);[127X[104X
+    [4X[28X<finite poset of size 75>[128X[104X
+  [4X[32X[104X
+  
+  [1X9.1-5 RadicalpSubgroups[101X
+  
+  [33X[1;0Y[29X[2XRadicalpSubgroups[102X( [3XG[103X, [3Xp[103X ) [32X function[133X
+  
+  [33X[0;0YThe  radical [23Xp[123X-subgroups of [23XG[123X. Recall that a [23Xp[123X-subgroup [23XH[123X of [23XG[123X is [13Xradical[113X if
+  [23XH=O_p(N_G(H))[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XRadicalpSubgroups(AlternatingGroup(5),2);[127X[104X
+    [4X[28X[ Group([ (1,3)(2,4), (1,2)(3,4) ]), Group([ (1,5)(2,3), (1,2)(3,5) ]), Group([ (2,4)(3,5), (2,3)(4,5) ]),[128X[104X
+    [4X[28X  Group([ (1,5)(3,4), (1,3)(4,5) ]), Group([ (1,4)(2,5), (1,2)(4,5) ]) ][128X[104X
+    [4X[25Xgap>[125X [27XList(last,Size);[127X[104X
+    [4X[28X[ 4, 4, 4, 4, 4 ][128X[104X
+  [4X[32X[104X
+  
+  [1X9.1-6 PosetOfRadicalpSubgroups[101X
+  
+  [33X[1;0Y[29X[2XPosetOfRadicalpSubgroups[102X( [3XG[103X, [3Xp[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XBoucPoset[102X( [3XG[103X, [3Xp[103X ) [32X operation[133X
+  
+  [33X[0;0YThe  poset [23X\mathcal{B}_p(G)[123X of radical [23Xp[123X-subgroups of a finite group [3XG[103X, also
+  known as the Bouc poset.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XBpG:=BoucPoset(AlternatingGroup(6),2);[127X[104X
+    [4X[28X<finite poset of size 75>[128X[104X
+    [4X[25Xgap>[125X [27XSpG:=BrownPoset(AlternatingGroup(6),2);[127X[104X
+    [4X[28X<finite poset of size 165>[128X[104X
+    [4X[25Xgap>[125X [27XHomotopyEquivalence(SpG,BpG);[127X[104X
+    [4X[28Xfail[128X[104X
+  [4X[32X[104X
+  
+  [1X9.1-7 RobinsonPoset[101X
+  
+  [33X[1;0Y[29X[2XRobinsonPoset[102X( [3XG[103X, [3Xp[103X ) [32X operation[133X
+  
+  [33X[0;0YThe  points of the Robinson poset [23X\mathcal{R}_p(G)[123X are the chains [23X(H_1 > H_2
+  > \ldots > H_k)[123X of [23Xp[123X-subgroups such that for every [23Xi[123X, [23XH_i \triangleleft H_1[123X.
+  The ordering is given by inclusion.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XR:=RobinsonPoset(AlternatingGroup(6),2);[127X[104X
+    [4X[28X<finite poset of size 615>[128X[104X
+    [4X[25Xgap>[125X [27XIsContractible(R);[127X[104X
+    [4X[28Xfalse[128X[104X
+  [4X[32X[104X
+  
+  [1X9.1-8 OrbitSubdivisionBoucPoset[101X
+  
+  [33X[1;0Y[29X[2XOrbitSubdivisionBoucPoset[102X( [3XG[103X, [3Xp[103X ) [32X operation[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XG:=SmallGroup(72,40);[127X[104X
+    [4X[28X<pc group of size 72 with 5 generators>[128X[104X
+    [4X[25Xgap>[125X [27XB:=OrbitSubdivisionBoucPoset(G,2);[127X[104X
+    [4X[28X<finite poset of size 5>[128X[104X
+    [4X[25Xgap>[125X [27XIsContractible(B);[127X[104X
+    [4X[28Xtrue[128X[104X
+  [4X[32X[104X
+  
+  [1X9.1-9 OrbitSubdivisionQuillenPoset[101X
+  
+  [33X[1;0Y[29X[2XOrbitSubdivisionQuillenPoset[102X( [3XG[103X, [3Xp[103X ) [32X operation[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XG:=SmallGroup(72,40);[127X[104X
+    [4X[28X<pc group of size 72 with 5 generators>[128X[104X
+    [4X[25Xgap>[125X [27XA:=OrbitSubdivisionQuillenPoset(G,2);[127X[104X
+    [4X[28X<finite poset of size 9>[128X[104X
+    [4X[25Xgap>[125X [27XIsContractible(A);[127X[104X
+    [4X[28Xtrue[128X[104X
+  [4X[32X[104X
+  
+  [1X9.1-10 OrbitSubdivisionBrownPoset[101X
+  
+  [33X[1;0Y[29X[2XOrbitSubdivisionBrownPoset[102X( [3XG[103X, [3Xp[103X ) [32X operation[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XG:=SmallGroup(72,40);[127X[104X
+    [4X[28X<pc group of size 72 with 5 generators>[128X[104X
+    [4X[25Xgap>[125X [27XS:=OrbitSubdivisionBrownPoset(G,2);[127X[104X
+    [4X[28X<finite poset of size 23>[128X[104X
+    [4X[25Xgap>[125X [27XIsContractible(S);[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XS2:=OrbitSubdivisionBrownPoset(PSL(2,7),2);[127X[104X
+    [4X[28X<finite poset of size 19>[128X[104X
+    [4X[25Xgap>[125X [27XIsContractible(S2);[127X[104X
+    [4X[28Xfalse[128X[104X
+  [4X[32X[104X
+  
+  [1X9.1-11 EulerCharacteristicQuillenPoset[101X
+  
+  [33X[1;0Y[29X[2XEulerCharacteristicQuillenPoset[102X( [3XG[103X, [3Xp[103X ) [32X operation[133X
+  
+  [33X[0;0YReturns  the  Euler characteristic of [23X\mathcal{A}_p(G)[123X without computing the
+  poset. This may be useful when the poset is too big.[133X
+  
+  
+  [1X9.2 [33X[0;0YPoset of subspaces of a vector space[133X[101X
+  
+  [1X9.2-1 PosetOfSubspaces[101X
+  
+  [33X[1;0Y[29X[2XPosetOfSubspaces[102X( [3XV[103X ) [32X operation[133X
+  
+  [33X[0;0YThe lattice of subspaces of the finite vector space [23XV[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XV:=GF(2)^4;[127X[104X
+    [4X[28X( GF(2)^4 )[128X[104X
+    [4X[25Xgap>[125X [27XP:=PosetOfSubspaces(V);[127X[104X
+    [4X[28X<finite poset of size 67>[128X[104X
+    [4X[25Xgap>[125X [27XMaximumPoset(P);[127X[104X
+    [4X[28X<vector space of dimension 4 over GF(2)>[128X[104X
+    [4X[25Xgap>[125X [27XMinimumPoset(P);[127X[104X
+    [4X[28X<vector space of dimension 0 over GF(2)>[128X[104X
+  [4X[32X[104X
+  
+  [1X9.2-2 PosetOfProperSubspaces[101X
+  
+  [33X[1;0Y[29X[2XPosetOfProperSubspaces[102X( [3XV[103X ) [32X operation[133X
+  
+  [33X[0;0YThe poset of nontrivial proper subspaces of the finite vector space [23XV[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XV:=GF(2)^4;[127X[104X
+    [4X[28X( GF(2)^4 )[128X[104X
+    [4X[25Xgap>[125X [27XQ:=PosetOfProperSubspaces(V);[127X[104X
+    [4X[28X<finite poset of size 65>[128X[104X
+    [4X[25Xgap>[125X [27XPosetHomology(Q);[127X[104X
+    [4X[28X[ [ 0 ], [  ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,[128X[104X
+    [4X[28X      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] ][128X[104X
+  [4X[32X[104X
+  

@@ -1,0 +1,302 @@
+  
+  [1X5 [33X[0;0YTopology[133X[101X
+  
+  [33X[0;0YA  poset can be viewed as a finite [23XT_0[123X-topological space whose open sets are
+  the  downsets.  The  topological  aspects  of posets can be found in [Bar11,
+  Section 1.1][133X
+  
+  
+  [1X5.1 [33X[0;0YFace poset and order complex[133X[101X
+  
+  [33X[0;0YGiven  a  finite poset [23XX[123X, its order complex [23X\mathcal{K}(X)[123X is the simplicial
+  complex  whose  vertices  are  the elements of [23XX[123X and whose simplices are the
+  nonempty  totally ordered subsets of [23XX[123X. If [23XK[123X is a finite simplicial complex,
+  then  its  face  poset [23X\mathcal{X}(K)[123X is the finite poset whose elements are
+  the  simplices of [23XK[123X and the order given by inclusion. Moreover, [23XX[123X (viewed as
+  a   finite  topological  space)  and  [23X\mathcal{K}(X)[123X  are  weak  equivalent.
+  Similarly, [23XK[123X and [23X\mathcal{X}(K)[123X are weak equivalent.[133X
+  
+  [1X5.1-1 FacePoset[101X
+  
+  [33X[1;0Y[29X[2XFacePoset[102X( [3XK[103X ) [32X operation[133X
+  
+  [33X[0;0YReturns the face poset of the simplicial complex [3XK[103X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3,4], [[2,1], [3,1], [4,2], [4,3]]);[127X[104X
+    [4X[28X<finite poset of size 4>[128X[104X
+    [4X[25Xgap>[125X [27XK:=OrderComplex(P);[127X[104X
+    [4X[28XSimplicial complex of dimension 2.[128X[104X
+    [4X[28X[128X[104X
+    [4X[25Xgap>[125X [27XPP:=FacePoset(K);[127X[104X
+    [4X[28X<finite poset of size 11>[128X[104X
+    [4X[25Xgap>[125X [27XSet(PP);[127X[104X
+    [4X[28X[ [ 1 ], [ 1, 2 ], [ 1, 2, 4 ], [ 1, 3 ], [ 1, 3, 4 ], [ 1, 4 ], [ 2 ], [ 2, 4 ], [ 3 ], [ 3, 4 ], [ 4 ] ][128X[104X
+  [4X[32X[104X
+  
+  [1X5.1-2 OrderComplex[101X
+  
+  [33X[1;0Y[29X[2XOrderComplex[102X( [3XX[103X ) [32X operation[133X
+  
+  [33X[0;0YReturns the order complex of the finite poset [3XX[103X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3,4], [[2,1], [3,1], [4,2], [4,3]]);[127X[104X
+    [4X[28X<finite poset of size 4>[128X[104X
+    [4X[25Xgap>[125X [27XK:=OrderComplex(P);[127X[104X
+    [4X[28XSimplicial complex of dimension 2.[128X[104X
+    [4X[28X[128X[104X
+    [4X[25Xgap>[125X [27XK!.vertices;[127X[104X
+    [4X[28X[ 1, 2, 3, 4 ][128X[104X
+    [4X[25Xgap>[125X [27Xg:=K!.simplices;[127X[104X
+    [4X[28Xfunction( n, i ) ... end[128X[104X
+    [4X[25Xgap>[125X [27Xg(1,1);[127X[104X
+    [4X[28X[ 1, 2 ][128X[104X
+    [4X[25Xgap>[125X [27Xg(1,2);[127X[104X
+    [4X[28X[ 1, 3 ][128X[104X
+  [4X[32X[104X
+  
+  [1X5.1-3 FacePoset[101X
+  
+  [33X[1;0Y[29X[2XFacePoset[102X( [3Xf[103X ) [32X operation[133X
+  
+  [33X[0;0YThe map [23X\mathcal{X}(f)[123X induced by the simplicial map [3Xf[103X in the face posets.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XG:=SmallGroup(72,40);[127X[104X
+    [4X[28X<pc group of size 72 with 5 generators>[128X[104X
+    [4X[25Xgap>[125X [27XSpG:=BrownPoset(G,2);[127X[104X
+    [4X[28X<finite poset of size 57>[128X[104X
+    [4X[25Xgap>[125X [27XQ:=Core(SpG);[127X[104X
+    [4X[28X<finite poset of size 21>[128X[104X
+    [4X[25Xgap>[125X [27XK:=OrderComplex(Q);[127X[104X
+    [4X[28XSimplicial complex of dimension 1.[128X[104X
+    [4X[28X[128X[104X
+    [4X[25Xgap>[125X [27XL:=OrderComplex(SpG);[127X[104X
+    [4X[28XSimplicial complex of dimension 2.[128X[104X
+    [4X[28X[128X[104X
+    [4X[25Xgap>[125X [27Xinc:=NaturalMaps(Q)[1];[127X[104X
+    [4X[28X<order preserving map>[128X[104X
+    [4X[25Xgap>[125X [27XSdinc:=FacePoset(OrderComplex(inc));[127X[104X
+    [4X[28X<order preserving map>[128X[104X
+  [4X[32X[104X
+  
+  [1X5.1-4 OrderComplex[101X
+  
+  [33X[1;0Y[29X[2XOrderComplex[102X( [3Xf[103X ) [32X operation[133X
+  
+  [33X[0;0YThe map [23X\mathcal{K}(f)[123X induced by the poset map [3Xf[103X in the order complexes.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XG:=SmallGroup(72,40);[127X[104X
+    [4X[28X<pc group of size 72 with 5 generators>[128X[104X
+    [4X[25Xgap>[125X [27XSpG:=BrownPoset(G,2);[127X[104X
+    [4X[28X<finite poset of size 57>[128X[104X
+    [4X[25Xgap>[125X [27XQ:=Core(SpG);[127X[104X
+    [4X[28X<finite poset of size 21>[128X[104X
+    [4X[25Xgap>[125X [27XK:=OrderComplex(Q);[127X[104X
+    [4X[28XSimplicial complex of dimension 1.[128X[104X
+    [4X[28X[128X[104X
+    [4X[25Xgap>[125X [27XL:=OrderComplex(SpG);[127X[104X
+    [4X[28XSimplicial complex of dimension 2.[128X[104X
+    [4X[28X[128X[104X
+    [4X[25Xgap>[125X [27Xret:=NaturalMaps(Q)[2];[127X[104X
+    [4X[28X<order preserving map>[128X[104X
+    [4X[25Xgap>[125X [27XKret:=OrderComplex(ret);[127X[104X
+    [4X[28XSimplicial Map[128X[104X
+    [4X[28X[128X[104X
+  [4X[32X[104X
+  
+  [1X5.1-5 BarycentricSubdivision[101X
+  
+  [33X[1;0Y[29X[2XBarycentricSubdivision[102X( [3XX[103X ) [32X operation[133X
+  
+  [33X[0;0YThe   barycentric   subdvidision   of  the  poset  [3XX[103X,  which  is  the  poset
+  [23X\mathcal{X}(\mathcal{K}(X))[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XW:=TheWallet();[127X[104X
+    [4X[28X<finite poset of size 11>[128X[104X
+    [4X[25Xgap>[125X [27XSdW:=BarycentricSubdivision(W);[127X[104X
+    [4X[28X<finite poset of size 53>[128X[104X
+    [4X[25Xgap>[125X [27XSdW = FacePoset(OrderComplex(W));[127X[104X
+    [4X[28Xtrue[128X[104X
+  [4X[32X[104X
+  
+  [1X5.1-6 BarycentricSubdivision[101X
+  
+  [33X[1;0Y[29X[2XBarycentricSubdivision[102X( [3XK[103X ) [32X operation[133X
+  
+  [33X[0;0YThe  barycentric  subdvidision  of  the  simplicial  complex [3XK[103X, which is the
+  simplicial complex [23X\mathcal{K}(\mathcal{X}(K))[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XW:=TheWallet();[127X[104X
+    [4X[28X<finite poset of size 11>[128X[104X
+    [4X[25Xgap>[125X [27XK:=OrderComplex(W);[127X[104X
+    [4X[28XSimplicial complex of dimension 2.[128X[104X
+    [4X[28X[128X[104X
+    [4X[25Xgap>[125X [27XSdK:=BarycentricSubdivision(K);[127X[104X
+    [4X[28XSimplicial complex of dimension 2.[128X[104X
+    [4X[28X[128X[104X
+  [4X[32X[104X
+  
+  [1X5.1-7 BarycentricSubdivision[101X
+  
+  [33X[1;0Y[29X[2XBarycentricSubdivision[102X( [3Xf[103X ) [32X operation[133X
+  
+  [33X[0;0YThe  induced  map  between  the  barycentric  subdivisions of the simplicial
+  complexes.[133X
+  
+  [4X[32X  Example  [32X[104X
+  [4X[32X[104X
+  
+  [1X5.1-8 BarycentricSubdivision[101X
+  
+  [33X[1;0Y[29X[2XBarycentricSubdivision[102X( [3Xf[103X ) [32X operation[133X
+  
+  [33X[0;0YThe induced map between the barycentric subdivisions of the posets.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XG:=SmallGroup(72,40);[127X[104X
+    [4X[28X<pc group of size 72 with 5 generators>[128X[104X
+    [4X[25Xgap>[125X [27XSpG:=BrownPoset(G,2);[127X[104X
+    [4X[28X<finite poset of size 57>[128X[104X
+    [4X[25Xgap>[125X [27XQ:=Core(SpG);[127X[104X
+    [4X[28X<finite poset of size 21>[128X[104X
+    [4X[25Xgap>[125X [27Xinc:=NaturalMaps(Q)[1];[127X[104X
+    [4X[28X<order preserving map>[128X[104X
+    [4X[25Xgap>[125X [27XSdSpG:=BarycentricSubdivision(SpG);[127X[104X
+    [4X[28X<finite poset of size 255>[128X[104X
+    [4X[25Xgap>[125X [27XSdinc:=BarycentricSubdivision(inc);[127X[104X
+    [4X[28X<order preserving map>[128X[104X
+    [4X[25Xgap>[125X [27XTargetMap(Sdinc) = SdSpG;[127X[104X
+    [4X[28Xtrue[128X[104X
+  [4X[32X[104X
+  
+  
+  [1X5.2 [33X[0;0YTopological invariants[133X[101X
+  
+  [1X5.2-1 PosetHomology[101X
+  
+  [33X[1;0Y[29X[2XPosetHomology[102X( [3XX[103X ) [32X operation[133X
+  
+  [33X[0;0YComputes the homology [23XH_*(X)[123X of the poset [3XX[103X viewed as a topological space.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XW:=TheWallet();[127X[104X
+    [4X[28X<finite poset of size 11>[128X[104X
+    [4X[25Xgap>[125X [27XPosetHomology(W);[127X[104X
+    [4X[28X[ [ 0 ], [  ], [  ] ][128X[104X
+    [4X[25Xgap>[125X [27XPosetHomology(MinimalFiniteModelSphere(2));[127X[104X
+    [4X[28X[ [ 0 ], [  ], [ 0 ] ][128X[104X
+  [4X[32X[104X
+  
+  [1X5.2-2 PosetHomology[101X
+  
+  [33X[1;0Y[29X[2XPosetHomology[102X( [3XX[103X, [3Xn[103X ) [32X operation[133X
+  
+  [33X[0;0YComputes  the homology group [23XH_{n}(X)[123X of the poset [3XX[103X viewed as a topological
+  space.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XW:=TheWallet();[127X[104X
+    [4X[28X<finite poset of size 11>[128X[104X
+    [4X[25Xgap>[125X [27XPosetHomology(W,1);[127X[104X
+    [4X[28X[  ][128X[104X
+    [4X[25Xgap>[125X [27XPosetHomology(W,0);[127X[104X
+    [4X[28X[ 0 ][128X[104X
+    [4X[25Xgap>[125X [27XPosetHomology(MinimalFiniteModelSphere(2),2);[127X[104X
+    [4X[28X[ 0 ][128X[104X
+  [4X[32X[104X
+  
+  [1X5.2-3 PosetHomology[101X
+  
+  [33X[1;0Y[29X[2XPosetHomology[102X( [3Xf[103X, [3Xn[103X ) [32X operation[133X
+  
+  [33X[0;0YThe  induced  map  [23XH_{n}(f)[123X  between  the homology groups of degree [3Xn[103X by the
+  poset map [3Xf[103X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XS2:=MinimalFiniteModelSphere(2);[127X[104X
+    [4X[28X<finite poset of size 6>[128X[104X
+    [4X[25Xgap>[125X [27Xid_S2:=IdentityMap(S2);[127X[104X
+    [4X[28X<order preserving map>[128X[104X
+    [4X[25Xgap>[125X [27XPosetHomology(id_S2,2);[127X[104X
+    [4X[28X[ g1 ] -> [ g1 ][128X[104X
+  [4X[32X[104X
+  
+  [1X5.2-4 EulerCharacteristic[101X
+  
+  [33X[1;0Y[29X[2XEulerCharacteristic[102X( [3XX[103X ) [32X attribute[133X
+  
+  [33X[0;0YComputes  the  Euler  Characteristic  of the poset [3XX[103X viewed as a topological
+  space.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XEulerCharacteristic(MinimalFiniteModelSphere(3));[127X[104X
+    [4X[28X0[128X[104X
+    [4X[25Xgap>[125X [27XEulerCharacteristic(MinimalFiniteModelSphere(4));[127X[104X
+    [4X[28X2[128X[104X
+    [4X[25Xgap>[125X [27XEulerCharacteristic(TheWallet());[127X[104X
+    [4X[28X1[128X[104X
+  [4X[32X[104X
+  
+  [1X5.2-5 FundamentalGroup[101X
+  
+  [33X[1;0Y[29X[2XFundamentalGroup[102X( [3XX[103X ) [32X operation[133X
+  
+  [33X[0;0YComputes the fundamental group of the poset [3XX[103X as is the fundamental group of
+  its order complex.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XFundamentalGroup(TheWallet());[127X[104X
+    [4X[28X<fp group on the generators [  ]>[128X[104X
+    [4X[25Xgap>[125X [27XOrder(last);[127X[104X
+    [4X[28X1[128X[104X
+    [4X[25Xgap>[125X [27XF:=FundamentalGroup(MinimalFiniteModelSphere(1));[127X[104X
+    [4X[28X<fp group of size infinity on the generators [ f1 ]>[128X[104X
+    [4X[25Xgap>[125X [27XRelatorsOfFpGroup(F);[127X[104X
+    [4X[28X[  ][128X[104X
+    [4X[25Xgap>[125X [27XGeneratorsOfGroup(F);[127X[104X
+    [4X[28X[ f1 ][128X[104X
+  [4X[32X[104X
+  
+  
+  [1X5.3 [33X[0;0YFixed Point Property[133X[101X
+  
+  [1X5.3-1 FixedPointsPosetHomomorphism[101X
+  
+  [33X[1;0Y[29X[2XFixedPointsPosetHomomorphism[102X( [3Xf[103X ) [32X attribute[133X
+  
+  [33X[0;0YReturns  the  subposet  of fixed points of [3Xf[103X. We only check names of points,
+  Source(f) is not neccesarily equal to Target(f).[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1..5], [[5,3],[5,2],[4,3],[4,2],[3,1],[2,1]]);[127X[104X
+    [4X[28X<finite poset of size 5>[128X[104X
+    [4X[25Xgap>[125X [27XA:=SubPoset(P,[1,2,3]);[127X[104X
+    [4X[28X<finite poset of size 3>[128X[104X
+    [4X[25Xgap>[125X [27XN:=NaturalMaps(A);[127X[104X
+    [4X[28X[ <order preserving map> ][128X[104X
+    [4X[25Xgap>[125X [27Xinc:=N[1];[127X[104X
+    [4X[28X<order preserving map>[128X[104X
+    [4X[25Xgap>[125X [27XF:=FixedPointsPosetHomomorphism(inc);[127X[104X
+    [4X[28X<finite poset of size 3>[128X[104X
+    [4X[25Xgap>[125X [27XSet(F);[127X[104X
+    [4X[28X[ 1, 2, 3 ][128X[104X
+  [4X[32X[104X
+  
+  [1X5.3-2 HasFixedPointProperty[101X
+  
+  [33X[1;0Y[29X[2XHasFixedPointProperty[102X( [3XX[103X ) [32X property[133X
+  [6XReturns:[106X  [33X[0;10Y[10Xtrue[110X or [10Xfalse[110X[133X
+  
+  [33X[0;0YReturns  [10Xtrue[110X  if  every  order  preserving  map [23Xf\colon X \to X[123X has a fixed
+  point, [10Xfalse[110X otherwise.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XHasFixedPointProperty(MinimalFiniteModelSphere(1));[127X[104X
+    [4X[28Xfalse[128X[104X
+  [4X[32X[104X
+  

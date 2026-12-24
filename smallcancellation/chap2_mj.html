@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+         "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head>
+<script type="text/javascript"
+  src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+<title>GAP (SmallCancellation) - Chapter 2: More small cancellation conditions</title>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta name="generator" content="GAPDoc2HTML" />
+<link rel="stylesheet" type="text/css" href="manual.css" />
+<script src="manual.js" type="text/javascript"></script>
+<script type="text/javascript">overwriteStyle();</script>
+</head>
+<body class="chap2"  onload="jscontent()">
+
+
+<div class="chlinktop"><span class="chlink1">Goto Chapter: </span><a href="chap0_mj.html">Top</a>  <a href="chap1_mj.html">1</a>  <a href="chap2_mj.html">2</a>  <a href="chap3_mj.html">3</a>  <a href="chap4_mj.html">4</a>  <a href="chapBib_mj.html">Bib</a>  <a href="chapInd_mj.html">Ind</a>  </div>
+
+<div class="chlinkprevnexttop">&nbsp;<a href="chap0_mj.html">[Top of Book]</a>&nbsp;  <a href="chap0_mj.html#contents">[Contents]</a>&nbsp;  &nbsp;<a href="chap1_mj.html">[Previous Chapter]</a>&nbsp;  &nbsp;<a href="chap3_mj.html">[Next Chapter]</a>&nbsp;  </div>
+
+<p id="mathjaxlink" class="pcenter"><a href="chap2.html">[MathJax off]</a></p>
+<p><a id="X7C381753830C1FC9" name="X7C381753830C1FC9"></a></p>
+<div class="ChapSects"><a href="chap2_mj.html#X7C381753830C1FC9">2 <span class="Heading">More small cancellation conditions</span></a>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap2_mj.html#X80D1F0077DAD58E1">2.1 <span class="Heading">Condition Tau'</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X82813DD6856992D1">2.1-1 GroupSatisfiesTauPrime</a></span>
+</div></div>
+</div>
+
+<h3>2 <span class="Heading">More small cancellation conditions</span></h3>
+
+<p><a id="X80D1F0077DAD58E1" name="X80D1F0077DAD58E1"></a></p>
+
+<h4>2.1 <span class="Heading">Condition Tau'</span></h4>
+
+<p>Condition <span class="SimpleMath">\(\mathcal{T}'\)</span> was introduced in <a href="chapBib_mj.html#biBBMSC20">[BMSC20]</a>. We give here the definition in terms of van Kampen diagrams. If <span class="SimpleMath">\(v\)</span> is an interior vertex in a reduced diagram <span class="SimpleMath">\(D\)</span>, let</p>
+
+<p class="center">\[d'_F(v)=\sum_{c\in v} \frac{\ell_1(c)+\ell_2(c)}{\ell_r(c)}\]</p>
+
+<p>where the sum is over all corners at <span class="SimpleMath">\(v\)</span>, <span class="SimpleMath">\(\ell_r(c)\)</span> is the length of the relator corresponding to the corner <span class="SimpleMath">\(c\)</span> and <span class="SimpleMath">\(\ell_i(c)\)</span> are the lenghts of the words written in the edges of the corner. A presentation <span class="SimpleMath">\(P\)</span> satisfies <span class="SimpleMath">\(\mathcal{T}'\)</span> if <span class="SimpleMath">\(2\leq d(v)-d'_F(v)\)</span> for every interior vertex <span class="SimpleMath">\(v\)</span> in every reduced diagram <span class="SimpleMath">\(D\)</span> over <span class="SimpleMath">\(P\)</span>. If this inequality is strict we say that the presentation satisfies condition <span class="SimpleMath">\(\mathcal{T}'_{&lt;}\)</span>.</p>
+
+<p class="center">\[ \]</p>
+
+<p>If <span class="SimpleMath">\(P\)</span> is a finite presentations satisfying <span class="SimpleMath">\(\mathcal{T}'_{&lt;}-C(3)\)</span> then the group presented by <span class="SimpleMath">\(P\)</span> is hyperbolic <a href="chapBib_mj.html#biBBMSC20">[BMSC20, Theorem 3.3]</a>. A presentation without proper powers which satisfies condition <span class="SimpleMath">\(\mathcal{T}'\)</span> is diagrammatically reducible (DR) <a href="chapBib_mj.html#biBBMSC20">[BMSC20, Theorem 3.2]</a>. If <span class="SimpleMath">\(P\)</span> satisfies <span class="SimpleMath">\(\mathcal{T'}-C'(\frac{1}{2})\)</span> and the defining relators have the same length then <span class="SimpleMath">\(P\)</span> satisfies a quadratic isoperimetric inequality and if in addition <span class="SimpleMath">\(P\)</span> is finite, it has solvable conjugacy problem <a href="chapBib_mj.html#biBBMSC20">[BMSC20, Theorem 4.2]</a>.</p>
+
+<p><a id="X82813DD6856992D1" name="X82813DD6856992D1"></a></p>
+
+<h5>2.1-1 GroupSatisfiesTauPrime</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; GroupSatisfiesTauPrime</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;function&nbsp;)</td></tr></table></div>
+<p>Given an FpGroup G gives the minimum of <span class="SimpleMath">\(d(v)-d'_F(v)\)</span>. Thus if the function returns a number greater than or equal to <span class="SimpleMath">\(2\)</span> the group presentation satisfies <span class="SimpleMath">\(\mathcal{T}'\)</span> and if the number is greater than <span class="SimpleMath">\(2\)</span> it satisfies <span class="SimpleMath">\(\mathcal{T}'_{&lt;}\)</span>. This function implements the algorithm in <a href="chapBib_mj.html#biBBMSC20">[BMSC20]</a>. For the moment the computation is done numerically using floating point numbers (this may be modified in a future version to do the computation exactly with rational numbers). External binaries need to be compiled.</p>
+
+
+<div class="example"><pre>
+</pre></div>
+
+
+<div class="chlinkprevnextbot">&nbsp;<a href="chap0_mj.html">[Top of Book]</a>&nbsp;  <a href="chap0_mj.html#contents">[Contents]</a>&nbsp;  &nbsp;<a href="chap1_mj.html">[Previous Chapter]</a>&nbsp;  &nbsp;<a href="chap3_mj.html">[Next Chapter]</a>&nbsp;  </div>
+
+
+<div class="chlinkbot"><span class="chlink1">Goto Chapter: </span><a href="chap0_mj.html">Top</a>  <a href="chap1_mj.html">1</a>  <a href="chap2_mj.html">2</a>  <a href="chap3_mj.html">3</a>  <a href="chap4_mj.html">4</a>  <a href="chapBib_mj.html">Bib</a>  <a href="chapInd_mj.html">Ind</a>  </div>
+
+<hr />
+<p class="foot">generated by <a href="http://www.math.rwth-aachen.de/~Frank.Luebeck/GAPDoc">GAPDoc2HTML</a></p>
+</body>
+</html>

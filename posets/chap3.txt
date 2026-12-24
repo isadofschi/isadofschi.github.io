@@ -1,0 +1,205 @@
+  
+  [1X3 [33X[0;0YClassical stuff[133X[101X
+  
+  
+  [1X3.1 [33X[0;0YElements above and below[133X[101X
+  
+  [1X3.1-1 ElementsAbove[101X
+  
+  [33X[1;0Y[29X[2XElementsAbove[102X( [3XX[103X, [3Xx[103X ) [32X operation[133X
+  
+  [33X[0;0YThe subposet [23XF_x=\{y\,:\, y \geq x\}[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);[127X[104X
+    [4X[28X<finite poset of size 3>[128X[104X
+    [4X[25Xgap>[125X [27XElementsAbove(P,1);[127X[104X
+    [4X[28X<finite poset of size 2>[128X[104X
+    [4X[25Xgap>[125X [27XSet(last);[127X[104X
+    [4X[28X[ 1, 3 ][128X[104X
+  [4X[32X[104X
+  
+  [1X3.1-2 ElementsStrictlyAbove[101X
+  
+  [33X[1;0Y[29X[2XElementsStrictlyAbove[102X( [3XX[103X, [3Xx[103X ) [32X operation[133X
+  
+  [33X[0;0YThe subposet [23X\hat{F}_x=\{y\,:\, y > x\}[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);[127X[104X
+    [4X[28X<finite poset of size 3>[128X[104X
+    [4X[25Xgap>[125X [27XSet(ElementsStrictlyAbove(P,1));[127X[104X
+    [4X[28X[ 3 ][128X[104X
+  [4X[32X[104X
+  
+  [1X3.1-3 ElementsBelow[101X
+  
+  [33X[1;0Y[29X[2XElementsBelow[102X( [3XX[103X, [3Xx[103X ) [32X operation[133X
+  
+  [33X[0;0YThe subposet [23XU_x=\{y\,:\, y \leq x\}[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);[127X[104X
+    [4X[28X<finite poset of size 3>[128X[104X
+    [4X[25Xgap>[125X [27XSet(ElementsBelow(P,3));[127X[104X
+    [4X[28X[ 1, 2, 3 ][128X[104X
+  [4X[32X[104X
+  
+  [1X3.1-4 ElementsStrictlyBelow[101X
+  
+  [33X[1;0Y[29X[2XElementsStrictlyBelow[102X( [3XX[103X, [3Xx[103X ) [32X operation[133X
+  
+  [33X[0;0YThe subposet [23X\hat{U}_x=\{y\,:\, y < x\}[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);[127X[104X
+    [4X[28X<finite poset of size 3>[128X[104X
+    [4X[25Xgap>[125X [27XElementsStrictlyBelow(P,3);[127X[104X
+    [4X[28X<finite poset of size 2>[128X[104X
+    [4X[25Xgap>[125X [27XSet(last);[127X[104X
+    [4X[28X[ 1, 2 ][128X[104X
+  [4X[32X[104X
+  
+  [1X3.1-5 ElementsComparable[101X
+  
+  [33X[1;0Y[29X[2XElementsComparable[102X( [3XX[103X, [3Xx[103X ) [32X operation[133X
+  
+  [33X[0;0YThe subposet given by the elements which are comparable with [23Xx[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);[127X[104X
+    [4X[28X<finite poset of size 3>[128X[104X
+    [4X[25Xgap>[125X [27XElementsComparable(P,2);[127X[104X
+    [4X[28X<finite poset of size 2>[128X[104X
+    [4X[25Xgap>[125X [27XSet(last);[127X[104X
+    [4X[28X[ 2, 3 ][128X[104X
+  [4X[32X[104X
+  
+  [1X3.1-6 ElementsStrictlyComparable[101X
+  
+  [33X[1;0Y[29X[2XElementsStrictlyComparable[102X( [3XX[103X, [3Xx[103X ) [32X operation[133X
+  
+  [33X[0;0YThe subposet given by the elements which are comparable with [23Xx[123X and different
+  from [23Xx[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);[127X[104X
+    [4X[28X<finite poset of size 3>[128X[104X
+    [4X[25Xgap>[125X [27XElementsStrictlyComparable(P,3);[127X[104X
+    [4X[28X<finite poset of size 2>[128X[104X
+    [4X[25Xgap>[125X [27XSet(last);[127X[104X
+    [4X[28X[ 1, 2 ][128X[104X
+  [4X[32X[104X
+  
+  [1X3.1-7 RemovePoint[101X
+  
+  [33X[1;0Y[29X[2XRemovePoint[102X( [3XX[103X, [3Xx[103X ) [32X operation[133X
+  
+  [33X[0;0YThe subposet [23XX\setminus x[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);[127X[104X
+    [4X[28X<finite poset of size 3>[128X[104X
+    [4X[25Xgap>[125X [27XQ:=RemovePoint(P,3);[127X[104X
+    [4X[28X<finite poset of size 2>[128X[104X
+    [4X[25Xgap>[125X [27XSet(Q);[127X[104X
+    [4X[28X[ 1, 2 ][128X[104X
+  [4X[32X[104X
+  
+  [1X3.1-8 RemoveCoveringRelation[101X
+  
+  [33X[1;0Y[29X[2XRemoveCoveringRelation[102X( [3XX[103X, [3Xe[103X ) [32X operation[133X
+  
+  [33X[0;0YThe  subposet  obtained  by  removing the covering relation [23Xe[123X from the Hasse
+  diagram of [23XX[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);[127X[104X
+    [4X[28X<finite poset of size 3>[128X[104X
+    [4X[25Xgap>[125X [27XQ:=RemoveCoveringRelation(P,[3,1]);[127X[104X
+    [4X[28X<finite poset of size 3>[128X[104X
+    [4X[25Xgap>[125X [27XCoveringRelations(Q);[127X[104X
+    [4X[28X[ [ 3, 2 ] ][128X[104X
+  [4X[32X[104X
+  
+  
+  [1X3.2 [33X[0;0YGrading and height[133X[101X
+  
+  [1X3.2-1 Grading[101X
+  
+  [33X[1;0Y[29X[2XGrading[102X( [3XX[103X ) [32X attribute[133X
+  
+  [33X[0;0YReturns  a  grading if the poset [3XX[103X is graded and [10Xfail[110X otherwise. The grading
+  is chosen so that the minimum grade is 0.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XS1:=MinimalFiniteModelSphere(1);[127X[104X
+    [4X[28X<finite poset of size 4>[128X[104X
+    [4X[25Xgap>[125X [27Xg:=Grading(S1);[127X[104X
+    [4X[28Xfunction( x ) ... end[128X[104X
+    [4X[25Xgap>[125X [27XMin:=MinimalElements(S1);;[127X[104X
+    [4X[25Xgap>[125X [27Xa:=Min[1];;[127X[104X
+    [4X[25Xgap>[125X [27Xg(a);[127X[104X
+    [4X[28X0[128X[104X
+    [4X[25Xgap>[125X [27Xb:=Set(S1)[3];;[127X[104X
+    [4X[25Xgap>[125X [27Xg(b);[127X[104X
+    [4X[28X1[128X[104X
+  [4X[32X[104X
+  
+  [1X3.2-2 Height[101X
+  
+  [33X[1;0Y[29X[2XHeight[102X( [3XX[103X, [3Xx[103X ) [32X operation[133X
+  
+  [33X[0;0YThe Height of a point in a poset.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1..5],[[5,4],[5,3],[4,2],[3,1],[2,1]]);[127X[104X
+    [4X[28X<finite poset of size 5>[128X[104X
+    [4X[25Xgap>[125X [27XGrading(P);[127X[104X
+    [4X[28Xfail[128X[104X
+    [4X[25Xgap>[125X [27XHeight(P,5);[127X[104X
+    [4X[28X3[128X[104X
+  [4X[32X[104X
+  
+  [1X3.2-3 Height[101X
+  
+  [33X[1;0Y[29X[2XHeight[102X( [3XX[103X ) [32X attribute[133X
+  
+  [33X[0;0YThe height of a poset.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XHeight(MinimalFiniteModelSphere(4));[127X[104X
+    [4X[28X4[128X[104X
+    [4X[25Xgap>[125X [27XHeight(MinimalFiniteModelSphere(5));[127X[104X
+    [4X[28X5[128X[104X
+    [4X[25Xgap>[125X [27XHeight(TheWallet());[127X[104X
+    [4X[28X2[128X[104X
+  [4X[32X[104X
+  
+  [1X3.2-4 ChainsPoset[101X
+  
+  [33X[1;0Y[29X[2XChainsPoset[102X( [3XX[103X ) [32X operation[133X
+  
+  [33X[0;0YThe  set  of  chains  of  [3XX[103X.  Each chain is represented as a list of points,
+  ordered  according to the order on [3XX[103X, the first element being the maximum of
+  the chain.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1..5],[[5,4],[5,3],[4,2],[3,1],[2,1]]);[127X[104X
+    [4X[28X<finite poset of size 5>[128X[104X
+    [4X[25Xgap>[125X [27XChainsPoset(P);[127X[104X
+    [4X[28X[ [ 1 ], [ 2 ], [ 2, 1 ], [ 3 ], [ 3, 1 ], [ 4 ], [ 4, 1 ], [ 4, 2 ], [128X[104X
+    [4X[28X  [ 4, 2, 1 ], [ 5 ], [ 5, 1 ], [ 5, 2 ], [ 5, 2, 1 ], [ 5, 3 ], [ 5, 3, 1 ], [128X[104X
+    [4X[28X  [ 5, 4 ], [ 5, 4, 1 ], [ 5, 4, 2 ], [ 5, 4, 2, 1 ] ][128X[104X
+  [4X[32X[104X
+  
+  [1X3.2-5 MobiusMatrix[101X
+  
+  [33X[1;0Y[29X[2XMobiusMatrix[102X( [3Xarg[103X ) [32X attribute[133X
+  
+  [1X3.2-6 MobiusFunction[101X
+  
+  [33X[1;0Y[29X[2XMobiusFunction[102X( [3XX[103X ) [32X attribute[133X
+  
+  [33X[0;0YThe Mobius function [23X\mu[123X of [23XX[123X.[133X
+  

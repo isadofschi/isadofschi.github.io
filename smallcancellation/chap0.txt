@@ -1,0 +1,61 @@
+  
+  
+                              [1X SmallCancellation [101X
+  
+  
+              [1X SmallCancellation/metric and nonmetric conditions [101X
+  
+  
+                                     1.0.4
+  
+  
+                                  24 June 2020
+  
+  
+                              Iván Sadofschi Costa
+  
+  
+  
+  Iván Sadofschi Costa
+      Email:    [7Xmailto:isadofschi@dm.uba.ar[107X
+      Homepage: [7Xhttp://mate.dm.uba.ar/~isadofschi[107X
+      Address:  [33X[0;14YPabellón I - Ciudad Universitaria (1428)[133X
+                [33X[0;14YBuenos Aires[133X
+                [33X[0;14YArgentina[133X
+  
+  
+  
+  -------------------------------------------------------
+  
+  
+  [1XContents (SmallCancellation)[101X
+  
+  1 [33X[0;0YSmall Cancellation Theory: the classical conditions[133X
+    1.1 [33X[0;0YIntroduction[133X
+    1.2 [33X[0;0YPieces[133X
+      1.2-1 PiecesOfGroup
+      1.2-2 PiecesOfPresentation
+    1.3 [33X[0;0YMetric small cancellation conditions[133X
+      1.3-1 GroupSatisfiesCPrime
+      1.3-2 PresentationSatisfiesCPrime
+    1.4 [33X[0;0YNon-metric small cancellation conditions[133X
+      1.4-1 GroupSatisfiesC
+      1.4-2 PresentationSatisfiesC
+      1.4-3 GroupSatisfiesT
+      1.4-4 PresentationSatisfiesT
+    1.5 [33X[0;0YImplementation details[133X
+  2 [33X[0;0YMore small cancellation conditions[133X
+    2.1 [33X[0;0YCondition Tau'[133X
+      2.1-1 GroupSatisfiesTauPrime
+  3 [33X[0;0YAdditional functions[133X
+    3.1 [33X[0;0YAdditional functions[133X
+      3.1-1 GraphFromAdjacencyMatrix
+      3.1-2 WhiteheadGraphAdjacencyMatrix
+      3.1-3 ExponentMatrixOfGroup
+      3.1-4 ExponentMatrixOfPresentation
+  4 [33X[0;0YInstalling and Loading the SmallCancellation Package[133X
+    4.1 [33X[0;0YCompiling Binaries of the SmallCancellation Package[133X
+    4.2 [33X[0;0YLoading the SmallCancellation Package[133X
+  
+  
+  [32X

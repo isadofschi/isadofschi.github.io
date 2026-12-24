@@ -1,0 +1,77 @@
+  
+  [1X8 [33X[0;0YPosets and presentations[133X[101X
+  
+  
+  [1X8.1 [33X[0;0YThe poset associated to a group presentation[133X[101X
+  
+  [1X8.1-1 PosetFpGroup[101X
+  
+  [33X[1;0Y[29X[2XPosetFpGroup[102X( [3XG[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XPosetPresentation[102X( [3XP[103X ) [32X operation[133X
+  
+  [33X[0;0YReturns  the  poset  associated  to  a  [10XFpGroup[110X or group presentation. It is
+  defined  as  the  face  poset of the barycentric subdivision of the standard
+  complex  associated  to  a finite group presentation. The presentation poset
+  has  height 2 and its fundamental group is isomorphic to [23XG[123X. For more details
+  on  this  construction,  see  [Fer17,  Definition  6.1.1].  For  a  finitely
+  presented  group  [3XG[103X, it returns a finite poset of height 2 whose fundamental
+  group is isomorphic to [3XG[103X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XF:=FreeGroup("x");;[127X[104X
+    [4X[25Xgap>[125X [27XAssignGeneratorVariables(F);;[127X[104X
+    [4X[28X#I  Assigned the global variables [ x ][128X[104X
+    [4X[25Xgap>[125X [27XG:=F/[x^2];;[127X[104X
+    [4X[25Xgap>[125X [27XP:=PosetFpGroup(G);[127X[104X
+    [4X[28X<finite poset of size 13>[128X[104X
+    [4X[25Xgap>[125X [27Xpi1:=FundamentalGroup(P);[127X[104X
+    [4X[28X#I  there are 1 generator and 1 relator of total length 2[128X[104X
+    [4X[28X<fp group on the generators [ f1 ]>[128X[104X
+    [4X[25Xgap>[125X [27XSize(pi1);[127X[104X
+    [4X[28X2[128X[104X
+  [4X[32X[104X
+  
+  
+  [1X8.2 [33X[0;0YDiscrete Morse theory for presentations[133X[101X
+  
+  [33X[0;0YDiscrete Morse Theory can be applied to obtain isomorphic presentations to a
+  given  finite  group  presentation.  Moreover,  under some hypothesis on the
+  matching,  the  resulting  presentation is in the same AC-class of the given
+  one.[133X
+  
+  [1X8.2-1 MorsePresentation[101X
+  
+  [33X[1;0Y[29X[2XMorsePresentation[102X( [3XG[103X, [3XM[103X ) [32X function[133X
+  
+  [33X[0;0YTakes  an  [10XFpGroup[110X [3XG[103X and an acyclic spanning matching with only one critical
+  cell  of dimensionvertex of height 0 in the poset [10XPosetFpGroup(G)[110X associated
+  to  [3XG[103X.  Returns  an  FpGroup  isomorphic  to  [3XG[103X  given  by  the presentation
+  associated to the [22X2[122X-complex obtained from [22XX[122X by collapsing cells according to
+  [3XM[103X.  Moreover,  the resulting presentation belongs to the same Andrews-Curtis
+  class than the presentation associated to [3XG[103X.[133X
+  
+  [1X8.2-2 GreedySpanningMatching[101X
+  
+  [33X[1;0Y[29X[2XGreedySpanningMatching[102X( [3XX[103X ) [32X function[133X
+  
+  [33X[0;0YTries to find a spanning matching for the poset [3XX[103X.[133X
+  
+  
+  [1X8.3 [33X[0;0YColorings and presentations[133X[101X
+  
+  [33X[0;0YColorings  can  be  applied  to  obtain  isomorphic presentations to a given
+  finite  group presentation. Moreover, under some hypothesis on the coloring,
+  the resulting presentation is in the same AC-class of the given one.[133X
+  
+  [1X8.3-1 ColoringPresentation[101X
+  
+  [33X[1;0Y[29X[2XColoringPresentation[102X( [3XG[103X, [3XA[103X ) [32X function[133X
+  
+  [33X[0;0YTakes  an  [10XFpGroup[110X  [3XG[103X  and  a  simply-connected  coloring  [3XA[103X  in  the  poset
+  [10XPosetFpGroup(G)[110X  associated  to  [3XG[103X  and  returns an [10XFpGroup[110X isomorphic to [3XG[103X.
+  Moreover, if [3XA[103X is a spanning collapsible subdiagram of [10XPosetFpGroup(G)[110X, then
+  the  resulting  presentation  of  [10XFpGroup[110X belongs to the same Andrews Curtis
+  class as the presentation of [3XG[103X.[133X
+  
+  [33X[0;0YThe reference for this chapter is [Fer17].[133X
+  

@@ -1,0 +1,588 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+         "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head>
+<script type="text/javascript"
+  src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+<title>GAP (Posets) - Chapter 6: Homotopy theory</title>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta name="generator" content="GAPDoc2HTML" />
+<link rel="stylesheet" type="text/css" href="manual.css" />
+<script src="manual.js" type="text/javascript"></script>
+<script type="text/javascript">overwriteStyle();</script>
+</head>
+<body class="chap6"  onload="jscontent()">
+
+
+<div class="chlinktop"><span class="chlink1">Goto Chapter: </span><a href="chap0_mj.html">Top</a>  <a href="chap1_mj.html">1</a>  <a href="chap2_mj.html">2</a>  <a href="chap3_mj.html">3</a>  <a href="chap4_mj.html">4</a>  <a href="chap5_mj.html">5</a>  <a href="chap6_mj.html">6</a>  <a href="chap7_mj.html">7</a>  <a href="chap8_mj.html">8</a>  <a href="chap9_mj.html">9</a>  <a href="chap10_mj.html">10</a>  <a href="chapBib_mj.html">Bib</a>  <a href="chapInd_mj.html">Ind</a>  </div>
+
+<div class="chlinkprevnexttop">&nbsp;<a href="chap0_mj.html">[Top of Book]</a>&nbsp;  <a href="chap0_mj.html#contents">[Contents]</a>&nbsp;  &nbsp;<a href="chap5_mj.html">[Previous Chapter]</a>&nbsp;  &nbsp;<a href="chap7_mj.html">[Next Chapter]</a>&nbsp;  </div>
+
+<p id="mathjaxlink" class="pcenter"><a href="chap6.html">[MathJax off]</a></p>
+<p><a id="X7D55CBDD86C279C8" name="X7D55CBDD86C279C8"></a></p>
+<div class="ChapSects"><a href="chap6_mj.html#X7D55CBDD86C279C8">6 <span class="Heading">Homotopy theory</span></a>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap6_mj.html#X82E857C28681031B">6.1 <span class="Heading">Beat points and homotopy type</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X78C4AAAA7EF9CF51">6.1-1 IsBeatPoint</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X86742B0F7B0E0FD6">6.1-2 IsUpBeatPoint</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X83F3D3C987228939">6.1-3 IsDownBeatPoint</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X82AE6CF07F6AA1FF">6.1-4 UpBeatPoints</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X7E12286E7B07A5E8">6.1-5 DownBeatPoints</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X7E57284285531F66">6.1-6 BeatPoints</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X7CF10B977AE69D49">6.1-7 Core</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X86DB98258001AD5B">6.1-8 CoreParallel</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X84A44E407DB45DDC">6.1-9 IsContractible</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X834C72DA86CE2079">6.1-10 HomotopyEquivalence</a></span>
+</div></div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap6_mj.html#X85CCF4A27A73F74C">6.2 <span class="Heading">Weak points and simple homotopy type</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X87F66C2D807F124C">6.2-1 IsWeakPoint</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X7946ED887BD7BC61">6.2-2 IsUpWeakPoint</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X7CC1154E7916BFA9">6.2-3 IsDownWeakPoint</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X857D194683096554">6.2-4 WeakPoints</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X79845DF481EC7CE2">6.2-5 UpWeakPoints</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X8538196A7BDE165F">6.2-6 DownWeakPoints</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X836FEC177D3FD27C">6.2-7 WeakCore</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X82FC52D28464FC64">6.2-8 MinWeakCore</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X8660FF0E8070B81C">6.2-9 IsCollapsible</a></span>
+</div></div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap6_mj.html#X877541DD7BA36A7F">6.3 <span class="Heading">Colorings</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X87F22F127BB4150C">6.3-1 FundamentalGroupByColoring</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X7C64A9F97E5A8186">6.3-2 SpanningForestHasseDiagram</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X831C35FE8152C72F">6.3-3 RandomSpanningForestHasseDiagram</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X7ECD16367AD19464">6.3-4 SpanningTreeHasseDiagram</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X875CFC8A785B8204">6.3-5 RandomSpanningTreeHasseDiagram</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X7D7C61FA8253BBE7">6.3-6 SpanningCollapsibleSubdiagram</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X7DA6259284C56804">6.3-7 RandomSpanningCollapsibleSubdiagram</a></span>
+</div></div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap6_mj.html#X7DB10C2E7AF6F4CD">6.4 <span class="Heading">Connectivity</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X7C48AC577BE9417F">6.4-1 PathInPoset</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X7C23C70979BB6B3D">6.4-2 ConnectedComponents</a></span>
+</div></div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap6_mj.html#X8786667280655A42">6.5 <span class="Heading">Fences and homotopies</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X83502BF4874AE59A">6.5-1 Fence</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap6_mj.html#X79E597CF7CFD91FB">6.5-2 AreHomotopic</a></span>
+</div></div>
+</div>
+
+<h3>6 <span class="Heading">Homotopy theory</span></h3>
+
+<p><a id="X82E857C28681031B" name="X82E857C28681031B"></a></p>
+
+<h4>6.1 <span class="Heading">Beat points and homotopy type</span></h4>
+
+<p>The main reference for this section is <a href="chapBib_mj.html#biBBarmakBook">[Bar11, Section 1.3]</a>. We recall here some important facts and definitions. We consider finite posets as finite topological spaces via the intrinsic topology where the open sets are the downsets. This topology is also known as the Alexandroff topology. A point <span class="SimpleMath">\(x\in X\)</span> is an <em>up beat point</em> if <span class="SimpleMath">\(\{y\,:\, y&gt; x\}\)</span> has a minimum. A point <span class="SimpleMath">\(x\in X\)</span> is a <em>down beat point</em> if <span class="SimpleMath">\(\{y\,:\, y&lt; x\}\)</span> has a maximum. A point <span class="SimpleMath">\(x\in X\)</span> is a <em>beat point</em> if it is either an up or a down beat point. A poset is <em>minimal</em> if it has no beat points. A <em>core</em> of a finite poset X is a strong deformation retract which is a minimal poset. The core of a poset is unique up to isomorphism. Moreover, any core of a poset can be reached by exctracting beat points. Two posets are homotopy equivalent if and only if their cores are isomorphic. A poset is contractible if its has only one point. This method of removing beat points to describe the homotopy type of finite posets with the Alexandroff topology was developed by R.E. Stong.</p>
+
+<p><a id="X78C4AAAA7EF9CF51" name="X78C4AAAA7EF9CF51"></a></p>
+
+<h5>6.1-1 IsBeatPoint</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsBeatPoint</code>( <var class="Arg">X</var>, <var class="Arg">x</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Checks if <span class="SimpleMath">\(x\)</span> is a beat point of <span class="SimpleMath">\(X\)</span>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);</span>
+&lt;finite poset of size 3&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsBeatPoint(P,3);</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsBeatPoint(P,1);</span>
+true
+</pre></div>
+
+<p><a id="X86742B0F7B0E0FD6" name="X86742B0F7B0E0FD6"></a></p>
+
+<h5>6.1-2 IsUpBeatPoint</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsUpBeatPoint</code>( <var class="Arg">X</var>, <var class="Arg">x</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Checks if <span class="SimpleMath">\(x\)</span> is an up beat point of <span class="SimpleMath">\(X\)</span>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);</span>
+&lt;finite poset of size 3&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsUpBeatPoint(P,1);</span>
+true
+</pre></div>
+
+<p><a id="X83F3D3C987228939" name="X83F3D3C987228939"></a></p>
+
+<h5>6.1-3 IsDownBeatPoint</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsDownBeatPoint</code>( <var class="Arg">X</var>, <var class="Arg">x</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Checks if <span class="SimpleMath">\(x\)</span> is a down beat point of <span class="SimpleMath">\(X\)</span>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);</span>
+&lt;finite poset of size 3&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsDownBeatPoint(P,1);</span>
+false
+</pre></div>
+
+<p><a id="X82AE6CF07F6AA1FF" name="X82AE6CF07F6AA1FF"></a></p>
+
+<h5>6.1-4 UpBeatPoints</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; UpBeatPoints</code>( <var class="Arg">X</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Returns the list of all the up beat points of the poset.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);</span>
+&lt;finite poset of size 3&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">UpBeatPoints(P);</span>
+[ 1, 2 ]
+</pre></div>
+
+<p><a id="X7E12286E7B07A5E8" name="X7E12286E7B07A5E8"></a></p>
+
+<h5>6.1-5 DownBeatPoints</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; DownBeatPoints</code>( <var class="Arg">X</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Returns the list of all the down beat points of the poset.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);</span>
+&lt;finite poset of size 3&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DownBeatPoints(P);</span>
+[  ]
+</pre></div>
+
+<p><a id="X7E57284285531F66" name="X7E57284285531F66"></a></p>
+
+<h5>6.1-6 BeatPoints</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; BeatPoints</code>( <var class="Arg">X</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Returns the list of all the beat points of the poset.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);</span>
+&lt;finite poset of size 3&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">BeatPoints(P);</span>
+[ 1, 2 ]
+</pre></div>
+
+<p><a id="X7CF10B977AE69D49" name="X7CF10B977AE69D49"></a></p>
+
+<h5>6.1-7 Core</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; Core</code>( <var class="Arg">X</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Returns the core of <span class="SimpleMath">\(X\)</span>. It also computes the natural inclusion map <span class="SimpleMath">\(i\colon \mathrm{core}(X) \to X\)</span> and a retraction <span class="SimpleMath">\(r\colon X \to \mathrm{core}(X)\)</span>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);</span>
+&lt;finite poset of size 3&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Q:=Core(P);</span>
+&lt;finite poset of size 1&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">N:=NaturalMaps(Q);</span>
+[ &lt;order preserving map&gt;, &lt;order preserving map&gt; ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">SourceMap(inc) = Q;</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">TargetMap(inc) = P;</span>
+true
+</pre></div>
+
+<p><a id="X86DB98258001AD5B" name="X86DB98258001AD5B"></a></p>
+
+<h5>6.1-8 CoreParallel</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; CoreParallel</code>( <var class="Arg">X</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Returns the core of <span class="SimpleMath">\(X\)</span> by using multiple processor cores. It also computes the natural inclusion map and a retraction. Note: only works on Linux.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G:=AlternatingGroup(8);</span>
+Alt( [ 1 .. 8 ] )
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">ApG:=QuillenPoset(G,2);</span>
+&lt;finite poset of size 2655&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">start:=Runtime();; Q:=Core(ApG);; Runtime()-start; </span>
+90996
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">start:=Runtime();; R:=CoreParallel(ApG);; Runtime()-start;</span>
+# Remaining points: 1710
+# Remaining points: 1010
+184
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Set(Q) = Set(R);</span>
+true
+</pre></div>
+
+<p><a id="X84A44E407DB45DDC" name="X84A44E407DB45DDC"></a></p>
+
+<h5>6.1-9 IsContractible</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsContractible</code>( <var class="Arg">X</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Checks if the finite poset is contractible.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);</span>
+&lt;finite poset of size 3&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsContractible(P);</span>
+true
+</pre></div>
+
+<p><a id="X834C72DA86CE2079" name="X834C72DA86CE2079"></a></p>
+
+<h5>6.1-10 HomotopyEquivalence</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; HomotopyEquivalence</code>( <var class="Arg">X</var>, <var class="Arg">Y</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns a homotopy equivalence <span class="SimpleMath">\(X\to Y\)</span> or fail if <span class="SimpleMath">\(X\)</span> and <span class="SimpleMath">\(Y\)</span> are not homotopy equivalent.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">S:=PosetByCoveringRelations([1,2,3,4], [[3,1],[3,2],[4,1],[4,2]]);</span>
+&lt;finite poset of size 4&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">S1:=MinimalFiniteModelSphere(1);</span>
+&lt;finite poset of size 4&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">HomotopyEquivalence(S,S1);</span>
+&lt;order preserving map&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);</span>
+&lt;finite poset of size 3&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">HomotopyEquivalence(S,P);</span>
+fail
+</pre></div>
+
+<p><a id="X85CCF4A27A73F74C" name="X85CCF4A27A73F74C"></a></p>
+
+<h4>6.2 <span class="Heading">Weak points and simple homotopy type</span></h4>
+
+<p>The reference for this section is <a href="chapBib_mj.html#biBBarmakBook">[Bar11, Section 4.2]</a>. As before, we consider finite posets with the Alexandroff topology. A point <span class="SimpleMath">\(x\in X\)</span> is an <em>up weak point</em> if <span class="SimpleMath">\(\{y\,:\, y&gt; x\}\)</span> is contractible. A point <span class="SimpleMath">\(x\in X\)</span> is a <em>down weak point</em> if <span class="SimpleMath">\(\{y\,:\, y&lt; x\}\)</span> is contractible. A point <span class="SimpleMath">\(x\in X\)</span> is a <em>weak point</em> if it is either an up or a down weak point. A weak core for <span class="SimpleMath">\(X\)</span> is a subposet of <span class="SimpleMath">\(X\)</span> without weak poitns and obtained from <span class="SimpleMath">\(X\)</span> by removing weak points. The poset <span class="SimpleMath">\(X\)</span> is collapsible if it admits a weak core with only one point. The weak cores of a finite poset do not need to be unique up to isomorphism.</p>
+
+<p><a id="X87F66C2D807F124C" name="X87F66C2D807F124C"></a></p>
+
+<h5>6.2-1 IsWeakPoint</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsWeakPoint</code>( <var class="Arg">X</var>, <var class="Arg">x</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Checks if <span class="SimpleMath">\(x\)</span> is a weak point of <span class="SimpleMath">\(X\)</span>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P:=PosetByCoveringRelations([1,2,3,4], [[2,1], [3,1], [4,2], [4,3]]);</span>
+&lt;finite poset of size 4&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWeakPoint(P,1);</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsBeatPoint(P,1);</span>
+false
+</pre></div>
+
+<p><a id="X7946ED887BD7BC61" name="X7946ED887BD7BC61"></a></p>
+
+<h5>6.2-2 IsUpWeakPoint</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsUpWeakPoint</code>( <var class="Arg">X</var>, <var class="Arg">x</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Checks if <span class="SimpleMath">\(x\)</span> is an weak point of <span class="SimpleMath">\(X\)</span>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P:=PosetByCoveringRelations([1,2,3,4], [[2,1], [3,1], [4,2], [4,3]]);</span>
+&lt;finite poset of size 4&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsUpWeakPoint(P,1);</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsUpBeatPoint(P,1);</span>
+false
+</pre></div>
+
+<p><a id="X7CC1154E7916BFA9" name="X7CC1154E7916BFA9"></a></p>
+
+<h5>6.2-3 IsDownWeakPoint</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsDownWeakPoint</code>( <var class="Arg">X</var>, <var class="Arg">x</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Checks if <span class="SimpleMath">\(x\)</span> is a down weak point of <span class="SimpleMath">\(X\)</span>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P:=PosetByCoveringRelations([1,2,3,4], [[2,1], [3,1], [4,2], [4,3]]);</span>
+&lt;finite poset of size 4&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsDownWeakPoint(P,4);</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsBeatPoint(P,4);</span>
+false
+</pre></div>
+
+<p><a id="X857D194683096554" name="X857D194683096554"></a></p>
+
+<h5>6.2-4 WeakPoints</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; WeakPoints</code>( <var class="Arg">X</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Return the list of all the weak points of the poset.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P:=PosetByCoveringRelations([1,2,3,4], [[2,1], [3,1], [4,2], [4,3]]);</span>
+&lt;finite poset of size 4&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">WeakPoints(P);</span>
+[ 1, 2, 3, 4 ]
+</pre></div>
+
+<p><a id="X79845DF481EC7CE2" name="X79845DF481EC7CE2"></a></p>
+
+<h5>6.2-5 UpWeakPoints</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; UpWeakPoints</code>( <var class="Arg">X</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Return the list of all the up weak points of the poset.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P:=PosetByCoveringRelations([1,2,3,4], [[2,1], [3,1], [4,2], [4,3]]);</span>
+&lt;finite poset of size 4&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">UpWeakPoints(P);</span>
+[ 1, 2, 3 ]
+</pre></div>
+
+<p><a id="X8538196A7BDE165F" name="X8538196A7BDE165F"></a></p>
+
+<h5>6.2-6 DownWeakPoints</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; DownWeakPoints</code>( <var class="Arg">X</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Return the list of all the down weak points of the poset.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P:=PosetByCoveringRelations([1,2,3,4], [[2,1], [3,1], [4,2], [4,3]]);</span>
+&lt;finite poset of size 4&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DownWeakPoints(P);</span>
+[ 2, 3, 4 ]
+</pre></div>
+
+<p><a id="X836FEC177D3FD27C" name="X836FEC177D3FD27C"></a></p>
+
+<h5>6.2-7 WeakCore</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; WeakCore</code>( <var class="Arg">X</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>A subposet of <span class="SimpleMath">\(X\)</span> without weak points obtained from <span class="SimpleMath">\(X\)</span> by removing weak points. Note that this subposet does not need to be unique up to isomorphism.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P:=PosetByCoveringRelations([1,2,3,4], [[2,1], [3,1], [4,2], [4,3]]);</span>
+&lt;finite poset of size 4&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">WeakCore(P);</span>
+&lt;finite poset of size 1&gt;
+</pre></div>
+
+<p><a id="X82FC52D28464FC64" name="X82FC52D28464FC64"></a></p>
+
+<h5>6.2-8 MinWeakCore</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; MinWeakCore</code>( <var class="Arg">X</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns a weak core of the poset with the minimum possible size. Again, this subposet does not need to be unique up to isomorphism.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">W:=TheWallet();</span>
+&lt;finite poset of size 11&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">MinWeakCore(W);</span>
+&lt;finite poset of size 1&gt;
+</pre></div>
+
+<p><a id="X8660FF0E8070B81C" name="X8660FF0E8070B81C"></a></p>
+
+<h5>6.2-9 IsCollapsible</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsCollapsible</code>( <var class="Arg">X</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Checks if the poset is collapsible.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">W:=TheWallet();</span>
+&lt;finite poset of size 11&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsCollapsible(W);</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsCollapsible(MinimalFiniteModelSphere(2));</span>
+false
+</pre></div>
+
+<p><a id="X877541DD7BA36A7F" name="X877541DD7BA36A7F"></a></p>
+
+<h4>6.3 <span class="Heading">Colorings</span></h4>
+
+<p>Colorings were introduced by Barmak and Minian in <a href="chapBib_mj.html#biBBarmakMinianColorings">[BM14]</a>. Given <span class="SimpleMath">\(X\)</span> a poset and <span class="SimpleMath">\(A\)</span> an (appropriate) coloring of the Hasse diagram of <span class="SimpleMath">\(X\)</span>, they propose a technique to compute a presentation of the fundamental group of <span class="SimpleMath">\(X\)</span> (see Theorem 4.4). A <span class="SimpleMath">\(\textit{coloring}\)</span> or <span class="SimpleMath">\(\textit{subdiagram}\)</span> <span class="SimpleMath">\(A\)</span> of <span class="SimpleMath">\(X\)</span> is a subgraph of the Hasse diagram of <span class="SimpleMath">\(X\)</span>. <span class="SimpleMath">\(A\)</span> has to satisfy some hypothesis to recover the fundamental group of <span class="SimpleMath">\(X\)</span>. For instance, <span class="SimpleMath">\(A\)</span> could be a simple-connected diagram containing all the vertices of <span class="SimpleMath">\(X\)</span>. Using colorings, they give a presentation of the fundamental group of <span class="SimpleMath">\(X\)</span> whose generators are the edges which are not in <span class="SimpleMath">\(A\)</span> and the relators are given by the <span class="SimpleMath">\(\textit{digons}\)</span>. A digon in a poset <span class="SimpleMath">\(X\)</span> is a subdiagram which is the union of two different <span class="SimpleMath">\(\textit{monotonic}\)</span> (or directed) edge-paths from a point <span class="SimpleMath">\(x\)</span> to a point <span class="SimpleMath">\(y\)</span> of <span class="SimpleMath">\(X\)</span>. This method can be applied to compute the fundamental group of any regular finite CW-complex by means of its face poset.</p>
+
+<p><a id="X87F22F127BB4150C" name="X87F22F127BB4150C"></a></p>
+
+<h5>6.3-1 FundamentalGroupByColoring</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; FundamentalGroupByColoring</code>( <var class="Arg">X</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; FundamentalGroupByColoring</code>( <var class="Arg">X</var>, <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Computes a presentation of the fundamental group of a connected poset <var class="Arg">X</var>. If specified, <var class="Arg">A</var> must be a simply-connected subdiagram of <var class="Arg">X</var>. When <var class="Arg">A</var> is not specified, a spanning tree in <var class="Arg"> X </var> is chosen arbitrarily. Returns an FpGroup isomorphic to <span class="SimpleMath">\(\pi_1(X)\)</span>. This method is implemented according to the optimized Definition 6.2.1 of <a href="chapBib_mj.html#biBFernandezThesis">[Fer17]</a>, to also apply this algorithm to the Andrews-Curtis Conjecture.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">W:=TheWallet();;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">FundamentalGroupByColoring(W);</span>
+&lt;fp group on the generators [ f1, f2, f3, f4, f5, f6 ]&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">RelatorsOfFpGroup(G);</span>
+[ f2, f3, f4, f5*f3^-1, f1*f5*f4^-1, f1*f6 ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">SimplifiedFpGroup(G);</span>
+&lt;fp group on the generators [  ]&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A:=SpanningCollapsibleSubdiagram(W);;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">FundamentalGroupByColoring(W,A);</span>
+&lt;fp group on the generators [  ]&gt;
+</pre></div>
+
+<p><a id="X7C64A9F97E5A8186" name="X7C64A9F97E5A8186"></a></p>
+
+<h5>6.3-2 SpanningForestHasseDiagram</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SpanningForestHasseDiagram</code>( <var class="Arg">X</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>A spanning forest of the Hasse diagram of <var class="Arg">X</var>.</p>
+
+<p><a id="X831C35FE8152C72F" name="X831C35FE8152C72F"></a></p>
+
+<h5>6.3-3 RandomSpanningForestHasseDiagram</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; RandomSpanningForestHasseDiagram</code>( <var class="Arg">X</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>A random spanning forest of the Hasse diagram of <var class="Arg">X</var>.</p>
+
+<p><a id="X7ECD16367AD19464" name="X7ECD16367AD19464"></a></p>
+
+<h5>6.3-4 SpanningTreeHasseDiagram</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SpanningTreeHasseDiagram</code>( <var class="Arg">X</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>A spanning tree of the Hasse diagram of <var class="Arg">X</var>. Returns fail if the poset is not connected.</p>
+
+<p><a id="X875CFC8A785B8204" name="X875CFC8A785B8204"></a></p>
+
+<h5>6.3-5 RandomSpanningTreeHasseDiagram</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; RandomSpanningTreeHasseDiagram</code>( <var class="Arg">X</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>A random spanning tree of the Hasse diagram of <var class="Arg">X</var>. Returns fail if the poset is not connected.</p>
+
+<p><a id="X7D7C61FA8253BBE7" name="X7D7C61FA8253BBE7"></a></p>
+
+<h5>6.3-6 SpanningCollapsibleSubdiagram</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SpanningCollapsibleSubdiagram</code>( <var class="Arg">X</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>A spanning collapsible subdiagram of the Hasse diagram of <var class="Arg">X</var> which is maximal (i.e. any addition of a single edge in the subdiagram corresponds to a non-collapsible poset).</p>
+
+<p><a id="X7DA6259284C56804" name="X7DA6259284C56804"></a></p>
+
+<h5>6.3-7 RandomSpanningCollapsibleSubdiagram</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; RandomSpanningCollapsibleSubdiagram</code>( <var class="Arg">X</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>A random maximal spanning collapsible subdiagram of the Hasse diagram of <var class="Arg">X</var>.</p>
+
+<p><a id="X7DB10C2E7AF6F4CD" name="X7DB10C2E7AF6F4CD"></a></p>
+
+<h4>6.4 <span class="Heading">Connectivity</span></h4>
+
+<p><a id="X7C48AC577BE9417F" name="X7C48AC577BE9417F"></a></p>
+
+<h5>6.4-1 PathInPoset</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; PathInPoset</code>( <var class="Arg">X</var>, <var class="Arg">x</var>, <var class="Arg">y</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>A path from <span class="SimpleMath">\(x\)</span> to <span class="SimpleMath">\(y\)</span> in <span class="SimpleMath">\(X\)</span> of the minimum possible length. Returns <code class="code">fail</code> if <span class="SimpleMath">\(x\)</span> and <span class="SimpleMath">\(y\)</span> are not in the same connected component of <span class="SimpleMath">\(X\)</span>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A:=PosetByCoveringRelations([1..8], [[5,1], [5,2], [6,2], [6,3], [7,3], [7,4], [8,4], [8,1]]);</span>
+&lt;finite poset of size 8&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PathInPoset(A,1,4);</span>
+[ 1, 8, 4 ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PathInPoset(A,2,4);</span>
+[ 2, 5, 1, 8, 4 ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">B:=PosetByCoveringRelations([1,2],[]);</span>
+&lt;finite poset of size 2&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PathInPoset(B,1,2);</span>
+fail
+</pre></div>
+
+<p><a id="X7C23C70979BB6B3D" name="X7C23C70979BB6B3D"></a></p>
+
+<h5>6.4-2 ConnectedComponents</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; ConnectedComponents</code>( <var class="Arg">X</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>The connected components of <span class="SimpleMath">\(X\)</span>, given as a list of subposets.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">S1:=MinimalFiniteModelSphere(1);;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">S2:=MinimalFiniteModelSphere(2);;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">C:=Coproduct(S1,S2);</span>
+&lt;finite poset of size 10&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">pi0:=ConnectedComponents(C);</span>
+[ &lt;finite poset of size 4&gt;, &lt;finite poset of size 6&gt; ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsomorphismPosets(S1,pi0[1]);</span>
+&lt;order preserving map&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsomorphismPosets(S2,pi0[2]);</span>
+&lt;order preserving map&gt;
+</pre></div>
+
+<p><a id="X8786667280655A42" name="X8786667280655A42"></a></p>
+
+<h4>6.5 <span class="Heading">Fences and homotopies</span></h4>
+
+<p>Two maps <span class="SimpleMath">\(f,g\colon X\to Y\)</span> are homotopic if and only if they are in the same connected component of <span class="SimpleMath">\(Y^X\)</span> which is equivalent to the existence of a <em>fence</em> <span class="SimpleMath">\(f=h_0\leq h_1 \geq h_2\leq \cdots \geq h_n=g\)</span>, see <a href="chapBib_mj.html#biBBarmakBook">[Bar11, Section 1.2]</a>.</p>
+
+<p><a id="X83502BF4874AE59A" name="X83502BF4874AE59A"></a></p>
+
+<h5>6.5-1 Fence</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; Fence</code>( <var class="Arg">f</var>, <var class="Arg">g</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Given <span class="SimpleMath">\(f,g\colon X\to Y\)</span>, if <span class="SimpleMath">\(f\)</span> and <span class="SimpleMath">\(g\)</span> are homotopic returns a fence (a path in <span class="SimpleMath">\(Y^X\)</span>) between <span class="SimpleMath">\(f\)</span> and <span class="SimpleMath">\(g\)</span> of the minimum possible length. Otherwise it returns <code class="code">fail</code>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">S1:=MinimalFiniteModelSphere(1);;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">point:=Set(S1)[1];;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">f:=PosetHomomorphismByImages(S1, S1, List(Set(S1),x-&gt;point));</span>
+&lt;order preserving map&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Fence(f,IdentityMap(S1));</span>
+fail
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A:=ConePoset(S1);</span>
+&lt;finite poset of size 5&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">p:=MaximumPoset(A);;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">g:=PosetHomomorphismByImages(A, A, List(Set(A),x-&gt;p));</span>
+&lt;order preserving map&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Fence(g,IdentityMap(A));</span>
+[ &lt;order preserving map&gt;, &lt;order preserving map&gt; ]
+</pre></div>
+
+<p><a id="X79E597CF7CFD91FB" name="X79E597CF7CFD91FB"></a></p>
+
+<h5>6.5-2 AreHomotopic</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AreHomotopic</code>( <var class="Arg">f</var>, <var class="Arg">g</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Given <span class="SimpleMath">\(f,g\colon X\to Y\)</span>, returns <code class="code">true</code> if <span class="SimpleMath">\(f\simeq g\)</span>, <code class="code">false</code> otherwise.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">S1:=MinimalFiniteModelSphere(1);;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">point:=Set(S1)[1];;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">f:=PosetHomomorphismByImages(S1, S1, List(Set(S1),x-&gt;point));</span>
+&lt;order preserving map&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AreHomotopic(f,IdentityMap(S1));</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A:=ConePoset(S1);</span>
+&lt;finite poset of size 5&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">p:=MaximumPoset(A);;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">g:=PosetHomomorphismByImages(A, A, List(Set(A),x-&gt;p));</span>
+&lt;order preserving map&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AreHomotopic(g,IdentityMap(A));</span>
+true
+</pre></div>
+
+
+<div class="chlinkprevnextbot">&nbsp;<a href="chap0_mj.html">[Top of Book]</a>&nbsp;  <a href="chap0_mj.html#contents">[Contents]</a>&nbsp;  &nbsp;<a href="chap5_mj.html">[Previous Chapter]</a>&nbsp;  &nbsp;<a href="chap7_mj.html">[Next Chapter]</a>&nbsp;  </div>
+
+
+<div class="chlinkbot"><span class="chlink1">Goto Chapter: </span><a href="chap0_mj.html">Top</a>  <a href="chap1_mj.html">1</a>  <a href="chap2_mj.html">2</a>  <a href="chap3_mj.html">3</a>  <a href="chap4_mj.html">4</a>  <a href="chap5_mj.html">5</a>  <a href="chap6_mj.html">6</a>  <a href="chap7_mj.html">7</a>  <a href="chap8_mj.html">8</a>  <a href="chap9_mj.html">9</a>  <a href="chap10_mj.html">10</a>  <a href="chapBib_mj.html">Bib</a>  <a href="chapInd_mj.html">Ind</a>  </div>
+
+<hr />
+<p class="foot">generated by <a href="http://www.math.rwth-aachen.de/~Frank.Luebeck/GAPDoc">GAPDoc2HTML</a></p>
+</body>
+</html>

@@ -1,0 +1,272 @@
+  
+  [1X7 [33X[0;0YMore reductions[133X[101X
+  
+  [33X[0;0YThe reference for this chapter is [Fer17].[133X
+  
+  
+  [1X7.1 [33X[0;0YQC Reductions[133X[101X
+  
+  [33X[0;0YWhat  we  call "down QC reduction" is usually called "QC Reduction". What we
+  call "up QC reduction" is usually called "QC op reduction"[133X
+  
+  [1X7.1-1 IsDownQCReduction[101X
+  
+  [33X[1;0Y[29X[2XIsDownQCReduction[102X( [3XX[103X, [3Xx[103X, [3Xy[103X ) [32X operation[133X
+  
+  [1X7.1-2 IsUpQCReduction[101X
+  
+  [33X[1;0Y[29X[2XIsUpQCReduction[102X( [3XX[103X, [3Xx[103X, [3Xy[103X ) [32X operation[133X
+  
+  [1X7.1-3 IsQCReduction[101X
+  
+  [33X[1;0Y[29X[2XIsQCReduction[102X( [3XX[103X, [3Xx[103X, [3Xy[103X ) [32X operation[133X
+  
+  [1X7.1-4 QCCore[101X
+  
+  [33X[1;0Y[29X[2XQCCore[102X( [3XX[103X ) [32X operation[133X
+  
+  [1X7.1-5 QCCores[101X
+  
+  [33X[1;0Y[29X[2XQCCores[102X( [3Xarg[103X ) [32X operation[133X
+  
+  [33X[0;0YNot implemented[133X
+  
+  
+  [1X7.2 [33X[0;0YOsaki reductions[133X[101X
+  
+  [1X7.2-1 IsDownOsakiReduction[101X
+  
+  [33X[1;0Y[29X[2XIsDownOsakiReduction[102X( [3XX[103X, [3Xx[103X ) [32X operation[133X
+  
+  [1X7.2-2 IsUpOsakiReduction[101X
+  
+  [33X[1;0Y[29X[2XIsUpOsakiReduction[102X( [3XX[103X, [3Xx[103X ) [32X operation[133X
+  
+  [1X7.2-3 DownOsakiReduction[101X
+  
+  [33X[1;0Y[29X[2XDownOsakiReduction[102X( [3XX[103X, [3Xx[103X ) [32X operation[133X
+  
+  [1X7.2-4 UpOsakiReduction[101X
+  
+  [33X[1;0Y[29X[2XUpOsakiReduction[102X( [3XX[103X, [3Xx[103X ) [32X operation[133X
+  
+  [1X7.2-5 DownOsakiCore[101X
+  
+  [33X[1;0Y[29X[2XDownOsakiCore[102X( [3XX[103X ) [32X operation[133X
+  
+  [1X7.2-6 UpOsakiCore[101X
+  
+  [33X[1;0Y[29X[2XUpOsakiCore[102X( [3XX[103X ) [32X operation[133X
+  
+  
+  [1X7.3 [33X[0;0YMiddle reductions[133X[101X
+  
+  [33X[0;0YSee [Fer17, Section 3.2.2][133X
+  
+  [1X7.3-1 IsDownMiddleReduction[101X
+  
+  [33X[1;0Y[29X[2XIsDownMiddleReduction[102X( [3XX[103X, [3Xx[103X, [3Xy[103X ) [32X operation[133X
+  
+  [1X7.3-2 IsUpMiddleReduction[101X
+  
+  [33X[1;0Y[29X[2XIsUpMiddleReduction[102X( [3XX[103X, [3Xx[103X, [3Xy[103X ) [32X operation[133X
+  
+  [1X7.3-3 IsMiddleReduction[101X
+  
+  [33X[1;0Y[29X[2XIsMiddleReduction[102X( [3XX[103X, [3Xx[103X, [3Xy[103X ) [32X operation[133X
+  
+  [1X7.3-4 MiddleReduction[101X
+  
+  [33X[1;0Y[29X[2XMiddleReduction[102X( [3XX[103X, [3Xx[103X, [3Xy[103X ) [32X operation[133X
+  
+  [1X7.3-5 MiddleReductionCore[101X
+  
+  [33X[1;0Y[29X[2XMiddleReductionCore[102X( [3XX[103X ) [32X operation[133X
+  
+  
+  [1X7.4 [33X[0;0YEdge reductions[133X[101X
+  
+  [1X7.4-1 IsDownEdgeReduction[101X
+  
+  [33X[1;0Y[29X[2XIsDownEdgeReduction[102X( [3XX[103X, [3Xe[103X ) [32X operation[133X
+  
+  [1X7.4-2 IsUpEdgeReduction[101X
+  
+  [33X[1;0Y[29X[2XIsUpEdgeReduction[102X( [3XX[103X, [3Xe[103X ) [32X operation[133X
+  
+  [1X7.4-3 IsEdgeReduction[101X
+  
+  [33X[1;0Y[29X[2XIsEdgeReduction[102X( [3XX[103X, [3Xe[103X ) [32X operation[133X
+  
+  [1X7.4-4 EdgeReduction[101X
+  
+  [33X[1;0Y[29X[2XEdgeReduction[102X( [3XX[103X, [3Xe[103X ) [32X operation[133X
+  
+  [1X7.4-5 EdgeReductionCore[101X
+  
+  [33X[1;0Y[29X[2XEdgeReductionCore[102X( [3XX[103X ) [32X operation[133X
+  
+  
+  [1X7.5 [33X[0;0YRandom reductions[133X[101X
+  
+  [1X7.5-1 RandomWeakPointReduction[101X
+  
+  [33X[1;0Y[29X[2XRandomWeakPointReduction[102X( [3XX[103X ) [32X function[133X
+  
+  [33X[0;0YRemoves a random weak point, if there is any.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XA1:=RandomWeakPointReduction(TheWallet());[127X[104X
+    [4X[28X# Weak point reduction: 3[128X[104X
+    [4X[28X<finite poset of size 10>[128X[104X
+    [4X[25Xgap>[125X [27XA2:=RandomWeakPointReduction(TheWallet());[127X[104X
+    [4X[28X# Weak point reduction: 3[128X[104X
+    [4X[28X<finite poset of size 10>[128X[104X
+    [4X[25Xgap>[125X [27XA3:=RandomWeakPointReduction(TheWallet());[127X[104X
+    [4X[28X# Weak point reduction: 11[128X[104X
+    [4X[28X<finite poset of size 10>[128X[104X
+    [4X[25Xgap>[125X [27XA1 = A2;[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XA1 = A3;[127X[104X
+    [4X[28Xfalse[128X[104X
+    [4X[25Xgap>[125X [27XRandomWeakPointReduction(MinimalFiniteModelSphere(1));[127X[104X
+    [4X[28X# No weak points.[128X[104X
+    [4X[28X<finite poset of size 4>[128X[104X
+  [4X[32X[104X
+  
+  [1X7.5-2 RandomQCReduction[101X
+  
+  [33X[1;0Y[29X[2XRandomQCReduction[102X( [3XX[103X ) [32X function[133X
+  
+  [33X[0;0YPerforms a random QC-reduction, if there is any. Recall that if [23Xx,y\in X[123X are
+  two  maximal elements such that [23XU_x\cup U_y[123X is contractible, then there is a
+  QC-reduction  from [23XX[123X to the quotient space [23XX/\{x,y\}[123X. See [Fer17, Definition
+  2.2.6].[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XMaximalElements(TheWallet());[127X[104X
+    [4X[28X[ 1, 2, 3, 4 ][128X[104X
+    [4X[25Xgap>[125X [27XRandomQCReduction(TheWallet());[127X[104X
+    [4X[28X# QC reduction: 1 3[128X[104X
+    [4X[28X<finite poset of size 10>[128X[104X
+    [4X[25Xgap>[125X [27XRandomQCReduction(TheWallet());[127X[104X
+    [4X[28X# QC reduction: 3 4[128X[104X
+    [4X[28X<finite poset of size 10>[128X[104X
+    [4X[25Xgap>[125X [27XRandomQCReduction(MinimalFiniteModelSphere(1));[127X[104X
+    [4X[28X# No QC reductions.[128X[104X
+    [4X[28X<finite poset of size 4>[128X[104X
+  [4X[32X[104X
+  
+  [1X7.5-3 RandomMiddleReduction[101X
+  
+  [33X[1;0Y[29X[2XRandomMiddleReduction[102X( [3XX[103X ) [32X function[133X
+  
+  [33X[0;0YPerforms a random middle-reduction, if there is any. Recall that if [23Xx,y\in X[123X
+  are  neither  maximal  nor  minimal points such that [23XU_z\cap U_y = \{*\}[123X for
+  every  [23Xz\in F_x - F_y[123X and [23XU_z\cap U_x = \{*\}[123X for every [23Xz\in F_y - F_x[123X, then
+  there  is  a  middle-reduction  from [23XX[123X to the quotient space [23XX/ \{x,y\}[123X. See
+  [Fer17, Definition 3.2.5].[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XRandomMiddleReduction(TheWallet());[127X[104X
+    [4X[28X# Middle reduction: 5 6[128X[104X
+    [4X[28X<finite poset of size 10>[128X[104X
+    [4X[25Xgap>[125X [27XRandomMiddleReduction(MinimalFiniteModelSphere(2));[127X[104X
+    [4X[28X# No middle reduction.[128X[104X
+    [4X[28X<finite poset of size 6>[128X[104X
+  [4X[32X[104X
+  
+  [1X7.5-4 RandomEdgeReduction[101X
+  
+  [33X[1;0Y[29X[2XRandomEdgeReduction[102X( [3XX[103X ) [32X function[133X
+  
+  [33X[0;0YPerforms  a  random  edge-reduction,  if  there  is  any. Recall that if [23Xe =
+  (x\prec  y)[123X  is an edge in the Hasse diagram of [23XX[123X, with [23Xy[123X a maximal element,
+  and  if  [23XU_b  -  e[123X  (the  poset  obtained  from [23XU_b[123X by removing the covering
+  relation  [23Xe[123X) is contractible, then there is an edge-reduction from [23XX[123X to [23XX-e[123X.
+  See [Fer17, Definition 3.2.10].[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XRandomEdgeReduction(TheWallet());[127X[104X
+    [4X[28X# Edge reduction: [ 7, 11 ][128X[104X
+    [4X[28X<finite poset of size 11>[128X[104X
+    [4X[25Xgap>[125X [27XRandomEdgeReduction(MinimalFiniteModelSphere(3));[127X[104X
+    [4X[28X# No edge reduction.[128X[104X
+    [4X[28X<finite poset of size 8>[128X[104X
+  [4X[32X[104X
+  
+  [1X7.5-5 RandomOsakiReduction[101X
+  
+  [33X[1;0Y[29X[2XRandomOsakiReduction[102X( [3XX[103X ) [32X function[133X
+  
+  [33X[0;0YPerforms  a random Osaki-reduction, if there is any. Recall that if [23Xx_0\in X[123X
+  is  an  element  such  that [23XU_x\cap U_{x_0}[123X is either empty or homotopically
+  trivial  for  all  [23Xx\in  X[123X,  then  there is a down Osaki-reduction from [23XX[123X to
+  [23XX/U_{x_0}[123X.  Similarly,  if  [23XF_x\cap F_{x_0}[123X is either empty or homotopically
+  trivial   for   all   [23Xx\in  X[123X  then  there  is  an  up  Osaki-reduction.  An
+  Osaki-reduction is either an up or down Osaki-reduction.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XRandomOsakiReduction(TheWallet());[127X[104X
+    [4X[28X# Up Osaki reduction: 5[128X[104X
+    [4X[28X<finite poset of size 9>[128X[104X
+    [4X[25Xgap>[125X [27XRandomOsakiReduction(FiniteModelProjectivePlane());[127X[104X
+    [4X[28X# No Osaki reduction.[128X[104X
+    [4X[28X<finite poset of size 13>[128X[104X
+  [4X[32X[104X
+  
+  [1X7.5-6 RandomReductionCore[101X
+  
+  [33X[1;0Y[29X[2XRandomReductionCore[102X( [3XX[103X ) [32X function[133X
+  
+  [33X[0;0YPerforms  the  random reductions described above until reaching a poset with
+  no more reductions. It also shows the list of performed reductions.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XT:=TheTriangle();[127X[104X
+    [4X[28X<finite poset of size 19>[128X[104X
+    [4X[25Xgap>[125X [27XWeakCore(T);[127X[104X
+    [4X[28X<finite poset of size 19>[128X[104X
+    [4X[25Xgap>[125X [27XRandomReductionCore(T);[127X[104X
+    [4X[28X# No middle reduction.[128X[104X
+    [4X[28X# No weak points.[128X[104X
+    [4X[28X# No Osaki reduction.[128X[104X
+    [4X[28X# No edge reduction.[128X[104X
+    [4X[28X# QC reduction: 16 17[128X[104X
+    [4X[28X# Middle reduction: 5 11[128X[104X
+    [4X[28X# QC reduction: 13 14[128X[104X
+    [4X[28X# QC reduction: 13 16[128X[104X
+    [4X[28X# Edge reduction: [ 8, 2 ][128X[104X
+    [4X[28X# Middle reduction: 4 10[128X[104X
+    [4X[28X# Down Osaki reduction: 7[128X[104X
+    [4X[28X# Up Osaki reduction: 5[128X[104X
+    [4X[28X# Weak point reduction: 8[128X[104X
+    [4X[28X# QC reduction: 7 11[128X[104X
+    [4X[28X# Middle reduction: 4 7[128X[104X
+    [4X[28X# Middle reduction: 6 9[128X[104X
+    [4X[28X# Edge reduction: [ 3, 1 ][128X[104X
+    [4X[28X# Weak point reduction: 5[128X[104X
+    [4X[28X# Up Osaki reduction: 5[128X[104X
+    [4X[28X# Weak point reduction: 4[128X[104X
+    [4X[28X# Down Osaki reduction: 3[128X[104X
+    [4X[28X# Weak point reduction: 1[128X[104X
+    [4X[28X# Up Osaki reduction: 2[128X[104X
+    [4X[28X# The poset has size 1.[128X[104X
+    [4X[28X<finite poset of size 1>[128X[104X
+  [4X[32X[104X
+  
+  [1X7.5-7 RandomReduction[101X
+  
+  [33X[1;0Y[29X[2XRandomReduction[102X( [3XX[103X ) [32X function[133X
+  
+  [33X[0;0YPerforms one of the reductions described above, chosen at random.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XRandomReduction(TheWallet());[127X[104X
+    [4X[28X# Weak point reduction: 3[128X[104X
+    [4X[28X<finite poset of size 10>[128X[104X
+    [4X[25Xgap>[125X [27XRandomReduction(TheWallet());[127X[104X
+    [4X[28X# Edge reduction: [ 5, 9 ][128X[104X
+    [4X[28X<finite poset of size 11>[128X[104X
+  [4X[32X[104X
+  

@@ -1,0 +1,7 @@
+  
+  [1X1 [33X[0;0YIntroduction[133X[101X
+  
+  [33X[0;0YThis  [5XGAP[105X  package  is  meant  to  be  a  toolbox  to  study  finite  posets
+  (equivalently,  [23XT_0[123X finite topological spaces) from a topological viewpoint.
+  Our main reference is [Bar11].[133X
+  

@@ -1,0 +1,48 @@
+  
+  [1X2 [33X[0;0YMore small cancellation conditions[133X[101X
+  
+  
+  [1X2.1 [33X[0;0YCondition Tau'[133X[101X
+  
+  [33X[0;0YCondition  [23X\mathcal{T}'[123X  was  introduced  in  [BMSC20].  We  give  here  the
+  definition  in terms of van Kampen diagrams. If [23Xv[123X is an interior vertex in a
+  reduced diagram [23XD[123X, let[133X
+  
+  
+  [24X[33X[0;6Yd'_F(v)=\sum_{c\in v} \frac{\ell_1(c)+\ell_2(c)}{\ell_r(c)}[133X
+  
+  [124X
+  
+  [33X[0;0Ywhere  the  sum  is  over  all  corners at [23Xv[123X, [23X\ell_r(c)[123X is the length of the
+  relator  corresponding  to the corner [23Xc[123X and [23X\ell_i(c)[123X are the lenghts of the
+  words  written  in  the  edges  of  the  corner.  A presentation [23XP[123X satisfies
+  [23X\mathcal{T}'[123X  if  [23X2\leq  d(v)-d'_F(v)[123X  for  every interior vertex [23Xv[123X in every
+  reduced  diagram  [23XD[123X  over  [23XP[123X.  If  this inequality is strict we say that the
+  presentation satisfies condition [23X\mathcal{T}'_{<}[123X.[133X
+  
+  
+  [24X[124X
+  
+  [33X[0;0YIf  [23XP[123X  is  a  finite presentations satisfying [23X\mathcal{T}'_{<}-C(3)[123X then the
+  group  presented  by  [23XP[123X  is hyperbolic [BMSC20, Theorem 3.3]. A presentation
+  without   proper   powers   which   satisfies   condition   [23X\mathcal{T}'[123X  is
+  diagrammatically  reducible  (DR)  [BMSC20,  Theorem  3.2].  If  [23XP[123X satisfies
+  [23X\mathcal{T'}-C'(\frac{1}{2})[123X  and the defining relators have the same length
+  then  [23XP[123X  satisfies a quadratic isoperimetric inequality and if in addition [23XP[123X
+  is finite, it has solvable conjugacy problem [BMSC20, Theorem 4.2].[133X
+  
+  [1X2.1-1 GroupSatisfiesTauPrime[101X
+  
+  [33X[1;0Y[29X[2XGroupSatisfiesTauPrime[102X( [3XG[103X ) [32X function[133X
+  
+  [33X[0;0YGiven  an  FpGroup G gives the minimum of [23Xd(v)-d'_F(v)[123X. Thus if the function
+  returns a number greater than or equal to [23X2[123X the group presentation satisfies
+  [23X\mathcal{T}'[123X   and   if   the   number   is  greater  than  [23X2[123X  it  satisfies
+  [23X\mathcal{T}'_{<}[123X.  This  function  implements the algorithm in [BMSC20]. For
+  the  moment the computation is done numerically using floating point numbers
+  (this may be modified in a future version to do the computation exactly with
+  rational numbers). External binaries need to be compiled.[133X
+  
+  [4X[32X  Example  [32X[104X
+  [4X[32X[104X
+  

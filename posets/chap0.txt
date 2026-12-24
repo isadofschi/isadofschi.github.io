@@ -1,0 +1,274 @@
+  
+  
+                                    [1X Posets [101X
+  
+  
+                          [1X Posets and finite spaces. [101X
+  
+  
+                                     1.0.2
+  
+  
+                                  25 May 2020
+  
+  
+                                Ximena Fernández
+  
+                                 Kevin Piterman
+  
+                              Iván Sadofschi Costa
+  
+  
+  
+  Ximena Fernández
+      Email:    [7Xmailto:xfernand@dm.uba.ar[107X
+      Homepage: [7Xhttp://mate.dm.uba.ar/~xfernand[107X
+      Address:  [33X[0;14YPabellón I - Ciudad Universitaria (1428)[133X
+                [33X[0;14YBuenos Aires[133X
+                [33X[0;14YArgentina[133X
+  
+  
+  Kevin Piterman
+      Email:    [7Xmailto:kpiterman@dm.uba.ar[107X
+      Homepage: [7Xhttp://mate.dm.uba.ar/~kpiterman[107X
+      Address:  [33X[0;14YPabellón I - Ciudad Universitaria (1428)[133X
+                [33X[0;14YBuenos Aires[133X
+                [33X[0;14YArgentina[133X
+  
+  
+  Iván Sadofschi Costa
+      Email:    [7Xmailto:isadofschi@dm.uba.ar[107X
+      Homepage: [7Xhttp://mate.dm.uba.ar/~isadofschi[107X
+      Address:  [33X[0;14YPabellón I - Ciudad Universitaria (1428)[133X
+                [33X[0;14YBuenos Aires[133X
+                [33X[0;14YArgentina[133X
+  
+  
+  
+  -------------------------------------------------------
+  
+  
+  [1XContents (Posets)[101X
+  
+  1 [33X[0;0YIntroduction[133X
+  2 [33X[0;0YPosets[133X
+    2.1 [33X[0;0YThe Poset type[133X
+      2.1-1 Ordering
+      2.1-2 Set
+      2.1-3 \=
+      2.1-4 Size
+      2.1-5 Iterator
+      2.1-6 \in
+    2.2 [33X[0;0YExamples of posets[133X
+      2.2-1 EmptyPoset
+      2.2-2 MinimalFiniteModelSphere
+      2.2-3 TheWallet
+      2.2-4 TheTriangle
+      2.2-5 FiniteModelProjectivePlane
+    2.3 [33X[0;0YPlotting posets[133X
+      2.3-1 DotCode
+      2.3-2 DotCodeToFile
+      2.3-3 PlotHasseDiagram
+      2.3-4 PlotMorseMatching
+    2.4 [33X[0;0YHomomorphisms[133X
+      2.4-1 IdentityMap
+      2.4-2 CompositionPosetHomomorphisms
+      2.4-3 SourceMap
+      2.4-4 TargetMap
+      2.4-5 UnderlyingFunction
+      2.4-6 Inverse
+      2.4-7 ImageMap
+      2.4-8 ImageMap
+      2.4-9 \*
+      2.4-10 \*
+      2.4-11 \^
+    2.5 [33X[0;0YConstructing poset homomorphisms in different ways[133X
+      2.5-1 PosetHomomorphismByFunction
+      2.5-2 PosetHomomorphismByFunctionNC
+      2.5-3 PosetHomomorphismByImages
+      2.5-4 PosetHomomorphismByMapping
+      2.5-5 IsomorphismPosets
+    2.6 [33X[0;0YConstruction of posets[133X
+      2.6-1 PosetByFunction
+      2.6-2 PosetByFunctionNC
+      2.6-3 PosetByOrderMatrix
+      2.6-4 PosetByOrderMatrix
+      2.6-5 PosetByOrderMatrixNC
+      2.6-6 PosetByOrderMatrixNC
+      2.6-7 PosetByOrderRelation
+      2.6-8 PosetByHasseDiagram
+      2.6-9 PosetByCoveringRelations
+    2.7 [33X[0;0YRepresentations of the ordering[133X
+      2.7-1 RelationByPoset
+      2.7-2 OrderMatrix
+      2.7-3 OrderingByIndex
+      2.7-4 CoveringRelations
+      2.7-5 UpperCovers
+      2.7-6 UpperCovers
+      2.7-7 LowerCovers
+      2.7-8 LowerCovers
+      2.7-9 MaximalElements
+      2.7-10 MinimalElements
+      2.7-11 MaximumPoset
+      2.7-12 MinimumPoset
+      2.7-13 IndicesElementsAbove
+      2.7-14 IndicesElementsBelow
+    2.8 [33X[0;0YSaving posets[133X
+      2.8-1 SavePosetAsListsOfElementsBelow
+      2.8-2 SavePosetAsOrderMatrix
+  3 [33X[0;0YClassical stuff[133X
+    3.1 [33X[0;0YElements above and below[133X
+      3.1-1 ElementsAbove
+      3.1-2 ElementsStrictlyAbove
+      3.1-3 ElementsBelow
+      3.1-4 ElementsStrictlyBelow
+      3.1-5 ElementsComparable
+      3.1-6 ElementsStrictlyComparable
+      3.1-7 RemovePoint
+      3.1-8 RemoveCoveringRelation
+    3.2 [33X[0;0YGrading and height[133X
+      3.2-1 Grading
+      3.2-2 Height
+      3.2-3 Height
+      3.2-4 ChainsPoset
+      3.2-5 MobiusMatrix
+      3.2-6 MobiusFunction
+  4 [33X[0;0YConstruction of new posets[133X
+    4.1 [33X[0;0YCategorical constructions[133X
+      4.1-1 SubPoset
+      4.1-2 CoproductOp
+      4.1-3 Coproduct
+      4.1-4 Join
+      4.1-5 ConePoset
+      4.1-6 SuspensionPoset
+      4.1-7 OppositePoset
+      4.1-8 MappingCylinderPosetHomomorphism
+      4.1-9 QuotientPoset
+      4.1-10 WedgePosets
+      4.1-11 HomPosets
+      4.1-12 Endomorphisms
+      4.1-13 AutomorphismGroup
+      4.1-14 Automorphisms
+    4.2 [33X[0;0YNatural maps[133X
+      4.2-1 NaturalMaps
+  5 [33X[0;0YTopology[133X
+    5.1 [33X[0;0YFace poset and order complex[133X
+      5.1-1 FacePoset
+      5.1-2 OrderComplex
+      5.1-3 FacePoset
+      5.1-4 OrderComplex
+      5.1-5 BarycentricSubdivision
+      5.1-6 BarycentricSubdivision
+      5.1-7 BarycentricSubdivision
+      5.1-8 BarycentricSubdivision
+    5.2 [33X[0;0YTopological invariants[133X
+      5.2-1 PosetHomology
+      5.2-2 PosetHomology
+      5.2-3 PosetHomology
+      5.2-4 EulerCharacteristic
+      5.2-5 FundamentalGroup
+    5.3 [33X[0;0YFixed Point Property[133X
+      5.3-1 FixedPointsPosetHomomorphism
+      5.3-2 HasFixedPointProperty
+  6 [33X[0;0YHomotopy theory[133X
+    6.1 [33X[0;0YBeat points and homotopy type[133X
+      6.1-1 IsBeatPoint
+      6.1-2 IsUpBeatPoint
+      6.1-3 IsDownBeatPoint
+      6.1-4 UpBeatPoints
+      6.1-5 DownBeatPoints
+      6.1-6 BeatPoints
+      6.1-7 Core
+      6.1-8 CoreParallel
+      6.1-9 IsContractible
+      6.1-10 HomotopyEquivalence
+    6.2 [33X[0;0YWeak points and simple homotopy type[133X
+      6.2-1 IsWeakPoint
+      6.2-2 IsUpWeakPoint
+      6.2-3 IsDownWeakPoint
+      6.2-4 WeakPoints
+      6.2-5 UpWeakPoints
+      6.2-6 DownWeakPoints
+      6.2-7 WeakCore
+      6.2-8 MinWeakCore
+      6.2-9 IsCollapsible
+    6.3 [33X[0;0YColorings[133X
+      6.3-1 FundamentalGroupByColoring
+      6.3-2 SpanningForestHasseDiagram
+      6.3-3 RandomSpanningForestHasseDiagram
+      6.3-4 SpanningTreeHasseDiagram
+      6.3-5 RandomSpanningTreeHasseDiagram
+      6.3-6 SpanningCollapsibleSubdiagram
+      6.3-7 RandomSpanningCollapsibleSubdiagram
+    6.4 [33X[0;0YConnectivity[133X
+      6.4-1 PathInPoset
+      6.4-2 ConnectedComponents
+    6.5 [33X[0;0YFences and homotopies[133X
+      6.5-1 Fence
+      6.5-2 AreHomotopic
+  7 [33X[0;0YMore reductions[133X
+    7.1 [33X[0;0YQC Reductions[133X
+      7.1-1 IsDownQCReduction
+      7.1-2 IsUpQCReduction
+      7.1-3 IsQCReduction
+      7.1-4 QCCore
+      7.1-5 QCCores
+    7.2 [33X[0;0YOsaki reductions[133X
+      7.2-1 IsDownOsakiReduction
+      7.2-2 IsUpOsakiReduction
+      7.2-3 DownOsakiReduction
+      7.2-4 UpOsakiReduction
+      7.2-5 DownOsakiCore
+      7.2-6 UpOsakiCore
+    7.3 [33X[0;0YMiddle reductions[133X
+      7.3-1 IsDownMiddleReduction
+      7.3-2 IsUpMiddleReduction
+      7.3-3 IsMiddleReduction
+      7.3-4 MiddleReduction
+      7.3-5 MiddleReductionCore
+    7.4 [33X[0;0YEdge reductions[133X
+      7.4-1 IsDownEdgeReduction
+      7.4-2 IsUpEdgeReduction
+      7.4-3 IsEdgeReduction
+      7.4-4 EdgeReduction
+      7.4-5 EdgeReductionCore
+    7.5 [33X[0;0YRandom reductions[133X
+      7.5-1 RandomWeakPointReduction
+      7.5-2 RandomQCReduction
+      7.5-3 RandomMiddleReduction
+      7.5-4 RandomEdgeReduction
+      7.5-5 RandomOsakiReduction
+      7.5-6 RandomReductionCore
+      7.5-7 RandomReduction
+  8 [33X[0;0YPosets and presentations[133X
+    8.1 [33X[0;0YThe poset associated to a group presentation[133X
+      8.1-1 PosetFpGroup
+    8.2 [33X[0;0YDiscrete Morse theory for presentations[133X
+      8.2-1 MorsePresentation
+      8.2-2 GreedySpanningMatching
+    8.3 [33X[0;0YColorings and presentations[133X
+      8.3-1 ColoringPresentation
+  9 [33X[0;0YPosets of subgroups of a finite group[133X
+    9.1 [33X[0;0YPosets of subgroups[133X
+      9.1-1 PosetOfSubgroups
+      9.1-2 PosetOfpSubgroups
+      9.1-3 ElementaryAbelianpSubgroups
+      9.1-4 PosetOfElementaryAbelianpSubgroups
+      9.1-5 RadicalpSubgroups
+      9.1-6 PosetOfRadicalpSubgroups
+      9.1-7 RobinsonPoset
+      9.1-8 OrbitSubdivisionBoucPoset
+      9.1-9 OrbitSubdivisionQuillenPoset
+      9.1-10 OrbitSubdivisionBrownPoset
+      9.1-11 EulerCharacteristicQuillenPoset
+    9.2 [33X[0;0YPoset of subspaces of a vector space[133X
+      9.2-1 PosetOfSubspaces
+      9.2-2 PosetOfProperSubspaces
+  10 [33X[0;0YThe Andrews-Curtis conjecture[133X
+    10.1 [33X[0;0YPotential Counterexamples[133X
+      10.1-1 AkbulutKirbyGroup
+      10.1-2 RapaportGroup
+      10.1-3 GordonGroup
+  
+  
+  [32X

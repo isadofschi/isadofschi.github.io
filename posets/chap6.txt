@@ -1,0 +1,493 @@
+  
+  [1X6 [33X[0;0YHomotopy theory[133X[101X
+  
+  
+  [1X6.1 [33X[0;0YBeat points and homotopy type[133X[101X
+  
+  [33X[0;0YThe  main reference for this section is [Bar11, Section 1.3]. We recall here
+  some  important  facts  and definitions. We consider finite posets as finite
+  topological  spaces  via  the intrinsic topology where the open sets are the
+  downsets.  This  topology is also known as the Alexandroff topology. A point
+  [23Xx\in  X[123X is an [13Xup beat point[113X if [23X\{y\,:\, y> x\}[123X has a minimum. A point [23Xx\in X[123X
+  is  a  [13Xdown beat point[113X if [23X\{y\,:\, y< x\}[123X has a maximum. A point [23Xx\in X[123X is a
+  [13Xbeat point[113X if it is either an up or a down beat point. A poset is [13Xminimal[113X if
+  it  has  no  beat points. A [13Xcore[113X of a finite poset X is a strong deformation
+  retract  which  is  a  minimal  poset.  The  core of a poset is unique up to
+  isomorphism.  Moreover,  any  core  of a poset can be reached by exctracting
+  beat  points.  Two posets are homotopy equivalent if and only if their cores
+  are  isomorphic.  A  poset  is  contractible if its has only one point. This
+  method  of  removing  beat  points  to  describe the homotopy type of finite
+  posets with the Alexandroff topology was developed by R.E. Stong.[133X
+  
+  [1X6.1-1 IsBeatPoint[101X
+  
+  [33X[1;0Y[29X[2XIsBeatPoint[102X( [3XX[103X, [3Xx[103X ) [32X operation[133X
+  
+  [33X[0;0YChecks if [23Xx[123X is a beat point of [23XX[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);[127X[104X
+    [4X[28X<finite poset of size 3>[128X[104X
+    [4X[25Xgap>[125X [27XIsBeatPoint(P,3);[127X[104X
+    [4X[28Xfalse[128X[104X
+    [4X[25Xgap>[125X [27XIsBeatPoint(P,1);[127X[104X
+    [4X[28Xtrue[128X[104X
+  [4X[32X[104X
+  
+  [1X6.1-2 IsUpBeatPoint[101X
+  
+  [33X[1;0Y[29X[2XIsUpBeatPoint[102X( [3XX[103X, [3Xx[103X ) [32X operation[133X
+  
+  [33X[0;0YChecks if [23Xx[123X is an up beat point of [23XX[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);[127X[104X
+    [4X[28X<finite poset of size 3>[128X[104X
+    [4X[25Xgap>[125X [27XIsUpBeatPoint(P,1);[127X[104X
+    [4X[28Xtrue[128X[104X
+  [4X[32X[104X
+  
+  [1X6.1-3 IsDownBeatPoint[101X
+  
+  [33X[1;0Y[29X[2XIsDownBeatPoint[102X( [3XX[103X, [3Xx[103X ) [32X operation[133X
+  
+  [33X[0;0YChecks if [23Xx[123X is a down beat point of [23XX[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);[127X[104X
+    [4X[28X<finite poset of size 3>[128X[104X
+    [4X[25Xgap>[125X [27XIsDownBeatPoint(P,1);[127X[104X
+    [4X[28Xfalse[128X[104X
+  [4X[32X[104X
+  
+  [1X6.1-4 UpBeatPoints[101X
+  
+  [33X[1;0Y[29X[2XUpBeatPoints[102X( [3XX[103X ) [32X attribute[133X
+  
+  [33X[0;0YReturns the list of all the up beat points of the poset.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);[127X[104X
+    [4X[28X<finite poset of size 3>[128X[104X
+    [4X[25Xgap>[125X [27XUpBeatPoints(P);[127X[104X
+    [4X[28X[ 1, 2 ][128X[104X
+  [4X[32X[104X
+  
+  [1X6.1-5 DownBeatPoints[101X
+  
+  [33X[1;0Y[29X[2XDownBeatPoints[102X( [3XX[103X ) [32X attribute[133X
+  
+  [33X[0;0YReturns the list of all the down beat points of the poset.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);[127X[104X
+    [4X[28X<finite poset of size 3>[128X[104X
+    [4X[25Xgap>[125X [27XDownBeatPoints(P);[127X[104X
+    [4X[28X[  ][128X[104X
+  [4X[32X[104X
+  
+  [1X6.1-6 BeatPoints[101X
+  
+  [33X[1;0Y[29X[2XBeatPoints[102X( [3XX[103X ) [32X attribute[133X
+  
+  [33X[0;0YReturns the list of all the beat points of the poset.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);[127X[104X
+    [4X[28X<finite poset of size 3>[128X[104X
+    [4X[25Xgap>[125X [27XBeatPoints(P);[127X[104X
+    [4X[28X[ 1, 2 ][128X[104X
+  [4X[32X[104X
+  
+  [1X6.1-7 Core[101X
+  
+  [33X[1;0Y[29X[2XCore[102X( [3XX[103X ) [32X attribute[133X
+  
+  [33X[0;0YReturns  the  core  of [23XX[123X. It also computes the natural inclusion map [23Xi\colon
+  \mathrm{core}(X) \to X[123X and a retraction [23Xr\colon X \to \mathrm{core}(X)[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);[127X[104X
+    [4X[28X<finite poset of size 3>[128X[104X
+    [4X[25Xgap>[125X [27XQ:=Core(P);[127X[104X
+    [4X[28X<finite poset of size 1>[128X[104X
+    [4X[25Xgap>[125X [27XN:=NaturalMaps(Q);[127X[104X
+    [4X[28X[ <order preserving map>, <order preserving map> ][128X[104X
+    [4X[25Xgap>[125X [27XSourceMap(inc) = Q;[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XTargetMap(inc) = P;[127X[104X
+    [4X[28Xtrue[128X[104X
+  [4X[32X[104X
+  
+  [1X6.1-8 CoreParallel[101X
+  
+  [33X[1;0Y[29X[2XCoreParallel[102X( [3XX[103X ) [32X attribute[133X
+  
+  [33X[0;0YReturns  the  core  of [23XX[123X by using multiple processor cores. It also computes
+  the natural inclusion map and a retraction. Note: only works on Linux.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XG:=AlternatingGroup(8);[127X[104X
+    [4X[28XAlt( [ 1 .. 8 ] )[128X[104X
+    [4X[25Xgap>[125X [27XApG:=QuillenPoset(G,2);[127X[104X
+    [4X[28X<finite poset of size 2655>[128X[104X
+    [4X[25Xgap>[125X [27Xstart:=Runtime();; Q:=Core(ApG);; Runtime()-start; [127X[104X
+    [4X[28X90996[128X[104X
+    [4X[25Xgap>[125X [27Xstart:=Runtime();; R:=CoreParallel(ApG);; Runtime()-start;[127X[104X
+    [4X[28X# Remaining points: 1710[128X[104X
+    [4X[28X# Remaining points: 1010[128X[104X
+    [4X[28X184[128X[104X
+    [4X[25Xgap>[125X [27XSet(Q) = Set(R);[127X[104X
+    [4X[28Xtrue[128X[104X
+  [4X[32X[104X
+  
+  [1X6.1-9 IsContractible[101X
+  
+  [33X[1;0Y[29X[2XIsContractible[102X( [3XX[103X ) [32X attribute[133X
+  
+  [33X[0;0YChecks if the finite poset is contractible.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);[127X[104X
+    [4X[28X<finite poset of size 3>[128X[104X
+    [4X[25Xgap>[125X [27XIsContractible(P);[127X[104X
+    [4X[28Xtrue[128X[104X
+  [4X[32X[104X
+  
+  [1X6.1-10 HomotopyEquivalence[101X
+  
+  [33X[1;0Y[29X[2XHomotopyEquivalence[102X( [3XX[103X, [3XY[103X ) [32X operation[133X
+  
+  [33X[0;0YReturns  a  homotopy  equivalence  [22XX-> Y[122X or fail if [23XX[123X and [23XY[123X are not homotopy
+  equivalent.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XS:=PosetByCoveringRelations([1,2,3,4], [[3,1],[3,2],[4,1],[4,2]]);[127X[104X
+    [4X[28X<finite poset of size 4>[128X[104X
+    [4X[25Xgap>[125X [27XS1:=MinimalFiniteModelSphere(1);[127X[104X
+    [4X[28X<finite poset of size 4>[128X[104X
+    [4X[25Xgap>[125X [27XHomotopyEquivalence(S,S1);[127X[104X
+    [4X[28X<order preserving map>[128X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3], [[3,1],[3,2]]);[127X[104X
+    [4X[28X<finite poset of size 3>[128X[104X
+    [4X[25Xgap>[125X [27XHomotopyEquivalence(S,P);[127X[104X
+    [4X[28Xfail[128X[104X
+  [4X[32X[104X
+  
+  
+  [1X6.2 [33X[0;0YWeak points and simple homotopy type[133X[101X
+  
+  [33X[0;0YThe  reference  for  this  section  is  [Bar11,  Section 4.2]. As before, we
+  consider  finite  posets with the Alexandroff topology. A point [23Xx\in X[123X is an
+  [13Xup  weak  point[113X if [23X\{y\,:\, y> x\}[123X is contractible. A point [23Xx\in X[123X is a [13Xdown
+  weak  point[113X  if  [23X\{y\,:\,  y<  x\}[123X is contractible. A point [23Xx\in X[123X is a [13Xweak
+  point[113X  if  it  is  either an up or a down weak point. A weak core for [23XX[123X is a
+  subposet  of  [23XX[123X  without  weak  poitns  and obtained from [23XX[123X by removing weak
+  points.  The  poset  [23XX[123X is collapsible if it admits a weak core with only one
+  point.  The  weak  cores  of  a  finite poset do not need to be unique up to
+  isomorphism.[133X
+  
+  [1X6.2-1 IsWeakPoint[101X
+  
+  [33X[1;0Y[29X[2XIsWeakPoint[102X( [3XX[103X, [3Xx[103X ) [32X operation[133X
+  
+  [33X[0;0YChecks if [23Xx[123X is a weak point of [23XX[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3,4], [[2,1], [3,1], [4,2], [4,3]]);[127X[104X
+    [4X[28X<finite poset of size 4>[128X[104X
+    [4X[25Xgap>[125X [27XIsWeakPoint(P,1);[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XIsBeatPoint(P,1);[127X[104X
+    [4X[28Xfalse[128X[104X
+  [4X[32X[104X
+  
+  [1X6.2-2 IsUpWeakPoint[101X
+  
+  [33X[1;0Y[29X[2XIsUpWeakPoint[102X( [3XX[103X, [3Xx[103X ) [32X operation[133X
+  
+  [33X[0;0YChecks if [23Xx[123X is an weak point of [23XX[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3,4], [[2,1], [3,1], [4,2], [4,3]]);[127X[104X
+    [4X[28X<finite poset of size 4>[128X[104X
+    [4X[25Xgap>[125X [27XIsUpWeakPoint(P,1);[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XIsUpBeatPoint(P,1);[127X[104X
+    [4X[28Xfalse[128X[104X
+  [4X[32X[104X
+  
+  [1X6.2-3 IsDownWeakPoint[101X
+  
+  [33X[1;0Y[29X[2XIsDownWeakPoint[102X( [3XX[103X, [3Xx[103X ) [32X operation[133X
+  
+  [33X[0;0YChecks if [23Xx[123X is a down weak point of [23XX[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3,4], [[2,1], [3,1], [4,2], [4,3]]);[127X[104X
+    [4X[28X<finite poset of size 4>[128X[104X
+    [4X[25Xgap>[125X [27XIsDownWeakPoint(P,4);[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XIsBeatPoint(P,4);[127X[104X
+    [4X[28Xfalse[128X[104X
+  [4X[32X[104X
+  
+  [1X6.2-4 WeakPoints[101X
+  
+  [33X[1;0Y[29X[2XWeakPoints[102X( [3XX[103X ) [32X attribute[133X
+  
+  [33X[0;0YReturn the list of all the weak points of the poset.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3,4], [[2,1], [3,1], [4,2], [4,3]]);[127X[104X
+    [4X[28X<finite poset of size 4>[128X[104X
+    [4X[25Xgap>[125X [27XWeakPoints(P);[127X[104X
+    [4X[28X[ 1, 2, 3, 4 ][128X[104X
+  [4X[32X[104X
+  
+  [1X6.2-5 UpWeakPoints[101X
+  
+  [33X[1;0Y[29X[2XUpWeakPoints[102X( [3XX[103X ) [32X attribute[133X
+  
+  [33X[0;0YReturn the list of all the up weak points of the poset.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3,4], [[2,1], [3,1], [4,2], [4,3]]);[127X[104X
+    [4X[28X<finite poset of size 4>[128X[104X
+    [4X[25Xgap>[125X [27XUpWeakPoints(P);[127X[104X
+    [4X[28X[ 1, 2, 3 ][128X[104X
+  [4X[32X[104X
+  
+  [1X6.2-6 DownWeakPoints[101X
+  
+  [33X[1;0Y[29X[2XDownWeakPoints[102X( [3XX[103X ) [32X attribute[133X
+  
+  [33X[0;0YReturn the list of all the down weak points of the poset.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3,4], [[2,1], [3,1], [4,2], [4,3]]);[127X[104X
+    [4X[28X<finite poset of size 4>[128X[104X
+    [4X[25Xgap>[125X [27XDownWeakPoints(P);[127X[104X
+    [4X[28X[ 2, 3, 4 ][128X[104X
+  [4X[32X[104X
+  
+  [1X6.2-7 WeakCore[101X
+  
+  [33X[1;0Y[29X[2XWeakCore[102X( [3XX[103X ) [32X operation[133X
+  
+  [33X[0;0YA subposet of [23XX[123X without weak points obtained from [23XX[123X by removing weak points.
+  Note that this subposet does not need to be unique up to isomorphism.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XP:=PosetByCoveringRelations([1,2,3,4], [[2,1], [3,1], [4,2], [4,3]]);[127X[104X
+    [4X[28X<finite poset of size 4>[128X[104X
+    [4X[25Xgap>[125X [27XWeakCore(P);[127X[104X
+    [4X[28X<finite poset of size 1>[128X[104X
+  [4X[32X[104X
+  
+  [1X6.2-8 MinWeakCore[101X
+  
+  [33X[1;0Y[29X[2XMinWeakCore[102X( [3XX[103X ) [32X operation[133X
+  
+  [33X[0;0YReturns a weak core of the poset with the minimum possible size. Again, this
+  subposet does not need to be unique up to isomorphism.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XW:=TheWallet();[127X[104X
+    [4X[28X<finite poset of size 11>[128X[104X
+    [4X[25Xgap>[125X [27XMinWeakCore(W);[127X[104X
+    [4X[28X<finite poset of size 1>[128X[104X
+  [4X[32X[104X
+  
+  [1X6.2-9 IsCollapsible[101X
+  
+  [33X[1;0Y[29X[2XIsCollapsible[102X( [3XX[103X ) [32X attribute[133X
+  
+  [33X[0;0YChecks if the poset is collapsible.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XW:=TheWallet();[127X[104X
+    [4X[28X<finite poset of size 11>[128X[104X
+    [4X[25Xgap>[125X [27XIsCollapsible(W);[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XIsCollapsible(MinimalFiniteModelSphere(2));[127X[104X
+    [4X[28Xfalse[128X[104X
+  [4X[32X[104X
+  
+  
+  [1X6.3 [33X[0;0YColorings[133X[101X
+  
+  [33X[0;0YColorings  were  introduced  by Barmak and Minian in [BM14]. Given [23XX[123X a poset
+  and  [23XA[123X  an  (appropriate) coloring of the Hasse diagram of [23XX[123X, they propose a
+  technique  to  compute  a  presentation  of  the fundamental group of [23XX[123X (see
+  Theorem  4.4).  A  [23X\textit{coloring}[123X  or  [23X\textit{subdiagram}[123X  [23XA[123X  of  [23XX[123X is a
+  subgraph  of  the  Hasse  diagram  of [23XX[123X. [23XA[123X has to satisfy some hypothesis to
+  recover   the   fundamental   group  of  [23XX[123X.  For  instance,  [23XA[123X  could  be  a
+  simple-connected  diagram containing all the vertices of [23XX[123X. Using colorings,
+  they  give a presentation of the fundamental group of [23XX[123X whose generators are
+  the   edges  which  are  not  in  [23XA[123X  and  the  relators  are  given  by  the
+  [23X\textit{digons}[123X.  A digon in a poset [23XX[123X is a subdiagram which is the union of
+  two  different [23X\textit{monotonic}[123X (or directed) edge-paths from a point [23Xx[123X to
+  a  point [23Xy[123X of [23XX[123X. This method can be applied to compute the fundamental group
+  of any regular finite CW-complex by means of its face poset.[133X
+  
+  [1X6.3-1 FundamentalGroupByColoring[101X
+  
+  [33X[1;0Y[29X[2XFundamentalGroupByColoring[102X( [3XX[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XFundamentalGroupByColoring[102X( [3XX[103X, [3XA[103X ) [32X operation[133X
+  
+  [33X[0;0YComputes  a presentation of the fundamental group of a connected poset [3XX[103X. If
+  specified,  [3XA[103X  must  be  a  simply-connected  subdiagram of [3XX[103X. When [3XA[103X is not
+  specified,  a spanning tree in [3X X [103X is chosen arbitrarily. Returns an FpGroup
+  isomorphic  to  [23X\pi_1(X)[123X.  This  method  is  implemented  according  to  the
+  optimized  Definition  6.2.1 of [Fer17], to also apply this algorithm to the
+  Andrews-Curtis Conjecture.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XW:=TheWallet();;[127X[104X
+    [4X[25Xgap>[125X [27XFundamentalGroupByColoring(W);[127X[104X
+    [4X[28X<fp group on the generators [ f1, f2, f3, f4, f5, f6 ]>[128X[104X
+    [4X[25Xgap>[125X [27XRelatorsOfFpGroup(G);[127X[104X
+    [4X[28X[ f2, f3, f4, f5*f3^-1, f1*f5*f4^-1, f1*f6 ][128X[104X
+    [4X[25Xgap>[125X [27XSimplifiedFpGroup(G);[127X[104X
+    [4X[28X<fp group on the generators [  ]>[128X[104X
+    [4X[25Xgap>[125X [27XA:=SpanningCollapsibleSubdiagram(W);;[127X[104X
+    [4X[25Xgap>[125X [27XFundamentalGroupByColoring(W,A);[127X[104X
+    [4X[28X<fp group on the generators [  ]>[128X[104X
+  [4X[32X[104X
+  
+  [1X6.3-2 SpanningForestHasseDiagram[101X
+  
+  [33X[1;0Y[29X[2XSpanningForestHasseDiagram[102X( [3XX[103X ) [32X operation[133X
+  
+  [33X[0;0YA spanning forest of the Hasse diagram of [3XX[103X.[133X
+  
+  [1X6.3-3 RandomSpanningForestHasseDiagram[101X
+  
+  [33X[1;0Y[29X[2XRandomSpanningForestHasseDiagram[102X( [3XX[103X ) [32X operation[133X
+  
+  [33X[0;0YA random spanning forest of the Hasse diagram of [3XX[103X.[133X
+  
+  [1X6.3-4 SpanningTreeHasseDiagram[101X
+  
+  [33X[1;0Y[29X[2XSpanningTreeHasseDiagram[102X( [3XX[103X ) [32X operation[133X
+  
+  [33X[0;0YA  spanning tree of the Hasse diagram of [3XX[103X. Returns fail if the poset is not
+  connected.[133X
+  
+  [1X6.3-5 RandomSpanningTreeHasseDiagram[101X
+  
+  [33X[1;0Y[29X[2XRandomSpanningTreeHasseDiagram[102X( [3XX[103X ) [32X operation[133X
+  
+  [33X[0;0YA  random spanning tree of the Hasse diagram of [3XX[103X. Returns fail if the poset
+  is not connected.[133X
+  
+  [1X6.3-6 SpanningCollapsibleSubdiagram[101X
+  
+  [33X[1;0Y[29X[2XSpanningCollapsibleSubdiagram[102X( [3XX[103X ) [32X operation[133X
+  
+  [33X[0;0YA spanning collapsible subdiagram of the Hasse diagram of [3XX[103X which is maximal
+  (i.e.  any  addition  of  a  single  edge in the subdiagram corresponds to a
+  non-collapsible poset).[133X
+  
+  [1X6.3-7 RandomSpanningCollapsibleSubdiagram[101X
+  
+  [33X[1;0Y[29X[2XRandomSpanningCollapsibleSubdiagram[102X( [3XX[103X ) [32X operation[133X
+  
+  [33X[0;0YA random maximal spanning collapsible subdiagram of the Hasse diagram of [3XX[103X.[133X
+  
+  
+  [1X6.4 [33X[0;0YConnectivity[133X[101X
+  
+  [1X6.4-1 PathInPoset[101X
+  
+  [33X[1;0Y[29X[2XPathInPoset[102X( [3XX[103X, [3Xx[103X, [3Xy[103X ) [32X operation[133X
+  
+  [33X[0;0YA  path  from  [23Xx[123X to [23Xy[123X in [23XX[123X of the minimum possible length. Returns [10Xfail[110X if [23Xx[123X
+  and [23Xy[123X are not in the same connected component of [23XX[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XA:=PosetByCoveringRelations([1..8], [[5,1], [5,2], [6,2], [6,3], [7,3], [7,4], [8,4], [8,1]]);[127X[104X
+    [4X[28X<finite poset of size 8>[128X[104X
+    [4X[25Xgap>[125X [27XPathInPoset(A,1,4);[127X[104X
+    [4X[28X[ 1, 8, 4 ][128X[104X
+    [4X[25Xgap>[125X [27XPathInPoset(A,2,4);[127X[104X
+    [4X[28X[ 2, 5, 1, 8, 4 ][128X[104X
+    [4X[25Xgap>[125X [27XB:=PosetByCoveringRelations([1,2],[]);[127X[104X
+    [4X[28X<finite poset of size 2>[128X[104X
+    [4X[25Xgap>[125X [27XPathInPoset(B,1,2);[127X[104X
+    [4X[28Xfail[128X[104X
+  [4X[32X[104X
+  
+  [1X6.4-2 ConnectedComponents[101X
+  
+  [33X[1;0Y[29X[2XConnectedComponents[102X( [3XX[103X ) [32X operation[133X
+  
+  [33X[0;0YThe connected components of [23XX[123X, given as a list of subposets.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XS1:=MinimalFiniteModelSphere(1);;[127X[104X
+    [4X[25Xgap>[125X [27XS2:=MinimalFiniteModelSphere(2);;[127X[104X
+    [4X[25Xgap>[125X [27XC:=Coproduct(S1,S2);[127X[104X
+    [4X[28X<finite poset of size 10>[128X[104X
+    [4X[25Xgap>[125X [27Xpi0:=ConnectedComponents(C);[127X[104X
+    [4X[28X[ <finite poset of size 4>, <finite poset of size 6> ][128X[104X
+    [4X[25Xgap>[125X [27XIsomorphismPosets(S1,pi0[1]);[127X[104X
+    [4X[28X<order preserving map>[128X[104X
+    [4X[25Xgap>[125X [27XIsomorphismPosets(S2,pi0[2]);[127X[104X
+    [4X[28X<order preserving map>[128X[104X
+  [4X[32X[104X
+  
+  
+  [1X6.5 [33X[0;0YFences and homotopies[133X[101X
+  
+  [33X[0;0YTwo  maps [23Xf,g\colon X\to Y[123X are homotopic if and only if they are in the same
+  connected  component  of [23XY^X[123X which is equivalent to the existence of a [13Xfence[113X
+  [23Xf=h_0\leq h_1 \geq h_2\leq \cdots \geq h_n=g[123X, see [Bar11, Section 1.2].[133X
+  
+  [1X6.5-1 Fence[101X
+  
+  [33X[1;0Y[29X[2XFence[102X( [3Xf[103X, [3Xg[103X ) [32X operation[133X
+  
+  [33X[0;0YGiven  [23Xf,g\colon X\to Y[123X, if [23Xf[123X and [23Xg[123X are homotopic returns a fence (a path in
+  [23XY^X[123X)  between  [23Xf[123X  and [23Xg[123X of the minimum possible length. Otherwise it returns
+  [10Xfail[110X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XS1:=MinimalFiniteModelSphere(1);;[127X[104X
+    [4X[25Xgap>[125X [27Xpoint:=Set(S1)[1];;[127X[104X
+    [4X[25Xgap>[125X [27Xf:=PosetHomomorphismByImages(S1, S1, List(Set(S1),x->point));[127X[104X
+    [4X[28X<order preserving map>[128X[104X
+    [4X[25Xgap>[125X [27XFence(f,IdentityMap(S1));[127X[104X
+    [4X[28Xfail[128X[104X
+    [4X[25Xgap>[125X [27XA:=ConePoset(S1);[127X[104X
+    [4X[28X<finite poset of size 5>[128X[104X
+    [4X[25Xgap>[125X [27Xp:=MaximumPoset(A);;[127X[104X
+    [4X[25Xgap>[125X [27Xg:=PosetHomomorphismByImages(A, A, List(Set(A),x->p));[127X[104X
+    [4X[28X<order preserving map>[128X[104X
+    [4X[25Xgap>[125X [27XFence(g,IdentityMap(A));[127X[104X
+    [4X[28X[ <order preserving map>, <order preserving map> ][128X[104X
+  [4X[32X[104X
+  
+  [1X6.5-2 AreHomotopic[101X
+  
+  [33X[1;0Y[29X[2XAreHomotopic[102X( [3Xf[103X, [3Xg[103X ) [32X operation[133X
+  
+  [33X[0;0YGiven [23Xf,g\colon X\to Y[123X, returns [10Xtrue[110X if [23Xf\simeq g[123X, [10Xfalse[110X otherwise.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XS1:=MinimalFiniteModelSphere(1);;[127X[104X
+    [4X[25Xgap>[125X [27Xpoint:=Set(S1)[1];;[127X[104X
+    [4X[25Xgap>[125X [27Xf:=PosetHomomorphismByImages(S1, S1, List(Set(S1),x->point));[127X[104X
+    [4X[28X<order preserving map>[128X[104X
+    [4X[25Xgap>[125X [27XAreHomotopic(f,IdentityMap(S1));[127X[104X
+    [4X[28Xfalse[128X[104X
+    [4X[25Xgap>[125X [27XA:=ConePoset(S1);[127X[104X
+    [4X[28X<finite poset of size 5>[128X[104X
+    [4X[25Xgap>[125X [27Xp:=MaximumPoset(A);;[127X[104X
+    [4X[25Xgap>[125X [27Xg:=PosetHomomorphismByImages(A, A, List(Set(A),x->p));[127X[104X
+    [4X[28X<order preserving map>[128X[104X
+    [4X[25Xgap>[125X [27XAreHomotopic(g,IdentityMap(A));[127X[104X
+    [4X[28Xtrue[128X[104X
+  [4X[32X[104X
+  
